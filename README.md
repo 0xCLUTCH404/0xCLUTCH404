@@ -121,13 +121,17 @@ I also maintain a separate public GitHub account with **1,700+ stars**.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=0xCLUTCH404&show_icons=true&theme=radical&bg_color=00000000&hide_border=true&custom_title=GitHub%20Statistics" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api?username=0xCLUTCH404&show_icons=true&theme=radical&bg_color=00000000&hide_border=true&custom_title=GitHub%20Statistics&cache_seconds=21600" alt="GitHub stats" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xCLUTCH404&layout=compact&theme=radical&bg_color=00000000&hide_border=true" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com?user=0xCLUTCH404&theme=radical&hide_border=true&background=00000000" alt="GitHub streak" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xCLUTCH404&layout=compact&theme=radical&bg_color=00000000&hide_border=true&cache_seconds=21600" alt="Top languages" />
 
 </div>
+
+**GitHub activity over the past year** · checked on 25 December 2026 (UTC)
+
+| Contributions | Repositories with commits | Current streak | Longest streak in this period |
+| :---: | :---: | :---: | :---: |
+| 173 | 14 | 1 day | 1 day |
 
 ---
 
