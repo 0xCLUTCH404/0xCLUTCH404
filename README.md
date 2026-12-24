@@ -58,42 +58,42 @@ My goal is to become a **penetration tester**, with a growing focus on **AI-assi
 <p><b>⚔️ Offensive & Network Security</b></p>
 
 <p>
-<img src="https://img.shields.io/badge/Nmap-111111?style=for-the-badge&logo=linux&logoColor=white" alt="Nmap"/> 
-<img src="https://img.shields.io/badge/Wireshark-111111?style=for-the-badge&logo=wireshark&logoColor=1679A7" alt="Wireshark"/> 
-<img src="https://img.shields.io/badge/Burp_Suite-111111?style=for-the-badge&logo=burpsuite&logoColor=FF6633" alt="Burp Suite"/> 
-<img src="https://img.shields.io/badge/OWASP-111111?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP"/> 
-<img src="https://img.shields.io/badge/Metasploit-111111?style=for-the-badge&logo=linux&logoColor=60B5DB" alt="Metasploit"/> 
-<img src="https://img.shields.io/badge/SQLMap-111111?style=for-the-badge&logo=python&logoColor=white" alt="SQLMap"/>
+<img src="https://img.shields.io/badge/Nmap-000000?style=for-the-badge&logo=linux&logoColor=white" alt="Nmap"/> 
+<img src="https://img.shields.io/badge/Wireshark-000000?style=for-the-badge&logo=wireshark&logoColor=1679A7" alt="Wireshark"/> 
+<img src="https://img.shields.io/badge/Burp_Suite-000000?style=for-the-badge&logo=burpsuite&logoColor=FF6633" alt="Burp Suite"/> 
+<img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP"/> 
+<img src="https://img.shields.io/badge/Metasploit-000000?style=for-the-badge&logo=linux&logoColor=60B5DB" alt="Metasploit"/> 
+<img src="https://img.shields.io/badge/SQLMap-000000?style=for-the-badge&logo=python&logoColor=white" alt="SQLMap"/>
 </p>
 
 <p><b>🔎 Code Analysis & Security Automation</b></p>
 
 <p>
-<img src="https://img.shields.io/badge/Semgrep-111111?style=for-the-badge&logo=semgrep&logoColor=purple" alt="Semgrep"/> 
-<img src="https://img.shields.io/badge/CodeQL-111111?style=for-the-badge&logo=github&logoColor=white" alt="CodeQL"/> 
-<img src="https://img.shields.io/badge/GitHub_Actions-111111?style=for-the-badge&logo=githubactions&logoColor=2088FF" alt="GitHub Actions"/> 
-<img src="https://img.shields.io/badge/AI_Security-111111?style=for-the-badge&logo=openai&logoColor=white" alt="AI Security"/>
+<img src="https://img.shields.io/badge/Semgrep-000000?style=for-the-badge&logo=semgrep&logoColor=purple" alt="Semgrep"/> 
+<img src="https://img.shields.io/badge/CodeQL-000000?style=for-the-badge&logo=github&logoColor=white" alt="CodeQL"/> 
+<img src="https://img.shields.io/badge/GitHub_Actions-000000?style=for-the-badge&logo=githubactions&logoColor=2088FF" alt="GitHub Actions"/> 
+<img src="https://img.shields.io/badge/AI_Security-000000?style=for-the-badge&logo=openai&logoColor=white" alt="AI Security"/>
 </p>
 
 <p><b>💻 Languages & Scripting</b></p>
 
 <p>
-<img src="https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python"/> 
-<img src="https://img.shields.io/badge/PowerShell-111111?style=for-the-badge&logo=powershell&logoColor=5391FE" alt="PowerShell"/> 
-<img src="https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5"/> 
-<img src="https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logo=css&logoColor=1572B6" alt="CSS3"/> 
-<img src="https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript"/> 
-<img src="https://img.shields.io/badge/Bash-111111?style=for-the-badge&logo=gnubash&logoColor=4EAA25" alt="Bash"/>
+<img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python"/> 
+<img src="https://img.shields.io/badge/PowerShell-000000?style=for-the-badge&logo=powershell&logoColor=5391FE" alt="PowerShell"/> 
+<img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5"/> 
+<img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css&logoColor=1572B6" alt="CSS3"/> 
+<img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript"/> 
+<img src="https://img.shields.io/badge/Bash-000000?style=for-the-badge&logo=gnubash&logoColor=4EAA25" alt="Bash"/>
 </p>
 
 <p><b>🖥️ Platforms & Environment</b></p>
 
 <p>
-<img src="https://img.shields.io/badge/Kali_Linux-111111?style=for-the-badge&logo=kalilinux&logoColor=557C94" alt="Kali Linux"/> 
-<img src="https://img.shields.io/badge/Windows_Server-111111?style=for-the-badge&logo=windows&logoColor=0078D4" alt="Windows Server"/> 
-<img src="https://img.shields.io/badge/pfSense-111111?style=for-the-badge&logo=freebsd&logoColor=white" alt="pfSense"/> 
-<img src="https://img.shields.io/badge/VMware-111111?style=for-the-badge&logo=vmware&logoColor=white" alt="VMware"/> 
-<img src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=F05032" alt="Git"/>
+<img src="https://img.shields.io/badge/Kali_Linux-000000?style=for-the-badge&logo=kalilinux&logoColor=557C94" alt="Kali Linux"/> 
+<img src="https://img.shields.io/badge/Windows_Server-000000?style=for-the-badge&logo=windows&logoColor=0078D4" alt="Windows Server"/> 
+<img src="https://img.shields.io/badge/pfSense-000000?style=for-the-badge&logo=freebsd&logoColor=white" alt="pfSense"/> 
+<img src="https://img.shields.io/badge/VMware-000000?style=for-the-badge&logo=vmware&logoColor=white" alt="VMware"/> 
+<img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=F05032" alt="Git"/>
 </p>
 
 <sub>Tools shown reflect technologies used, studied or currently being explored; they are not claims of professional certification or advanced proficiency.</sub>
@@ -140,7 +140,7 @@ My goal is to become a **penetration tester**, with a growing focus on **AI-assi
 
 <img src="https://komarev.com/ghpvc/?username=0xCLUTCH404&label=Profile%20Views&color=6d28d9&style=flat-square" alt="Profile views" />
 
-<a href="https://github.com/0xCLUTCH404"><img src="https://img.shields.io/badge/GitHub-0xCLUTCH404-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
+<a href="https://github.com/0xCLUTCH404"><img src="https://img.shields.io/badge/GitHub-0xCLUTCH404-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
 
 </div>
 
