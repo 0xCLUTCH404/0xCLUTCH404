@@ -8,8 +8,8 @@
 
 Exploring pentesting, secure infrastructure and the intersection of AI and application security.
 
-[![Followers](https://img.shields.io/github/followers/Petit-Homme002?style=for-the-badge&label=Followers&labelColor=111111&color=ffffff)](https://github.com/Petit-Homme002?tab=followers)
-[![Profile views](https://komarev.com/ghpvc/?username=Petit-Homme002&label=Profile%20views&color=111111&style=for-the-badge)](https://github.com/Petit-Homme002)
+[![Followers](https://img.shields.io/github/followers/0xCLUTCH404?style=for-the-badge&label=Followers&labelColor=111111&color=ffffff)](https://github.com/0xCLUTCH404?tab=followers)
+[![Profile views](https://komarev.com/ghpvc/?username=0xCLUTCH404&label=Profile%20views&color=111111&style=for-the-badge)](https://github.com/0xCLUTCH404)
 
 </div>
 
@@ -35,9 +35,9 @@ Exploring pentesting, secure infrastructure and the intersection of AI and appli
 
 | Project | Focus | Links |
 | :--- | :--- | :--- |
-| **GuardiHack — Cellule RSSI** | Interactive cyber-crisis simulator with phishing, ransomware and third-party compromise scenarios | [Repository](https://github.com/Petit-Homme002/guardihack-rssi) · [Live demo](https://Petit-Homme002.github.io/guardihack-rssi/) |
-| **EvidentyX interactive mockup** | Browser-based investigation prototype | [Repository](https://github.com/Petit-Homme002/Maquette-pour-Aajax00) |
-| **JXB Panel** | Web interface prototype | [Repository](https://github.com/Petit-Homme002/jxb-panel) |
+| **GuardiHack — Cellule RSSI** | Interactive cyber-crisis simulator with phishing, ransomware and third-party compromise scenarios | [Repository](https://github.com/0xCLUTCH404/guardihack-rssi) · [Live demo](https://0xCLUTCH404.github.io/guardihack-rssi/) |
+| **EvidentyX interactive mockup** | Browser-based investigation prototype | [Repository](https://github.com/0xCLUTCH404/Maquette-pour-Aajax00) |
+| **JXB Panel** | Web interface prototype | [Repository](https://github.com/0xCLUTCH404/jxb-panel) |
 
 ## Skills & tools
 
@@ -51,11 +51,11 @@ Exploring pentesting, secure infrastructure and the intersection of AI and appli
 
 <div align="center">
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Petit-Homme002&show_icons=true&theme=github_dark&hide_border=true)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=0xCLUTCH404&show_icons=true&theme=github_dark&hide_border=true)
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Petit-Homme002&layout=compact&theme=github_dark&hide_border=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=0xCLUTCH404&layout=compact&theme=github_dark&hide_border=true)
 
-![Contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=Petit-Homme002&theme=github-dark&hide_border=true)
+![Contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=0xCLUTCH404&theme=github-dark&hide_border=true)
 
 </div>
 
@@ -65,6 +65,6 @@ Exploring pentesting, secure infrastructure and the intersection of AI and appli
 
 *Learning by building. Documenting the process. Sharing what works.*
 
-[GitHub](https://github.com/Petit-Homme002) · [Projects](https://github.com/Petit-Homme002?tab=repositories)
+[GitHub](https://github.com/0xCLUTCH404) · [Projects](https://github.com/0xCLUTCH404?tab=repositories)
 
 </div>
