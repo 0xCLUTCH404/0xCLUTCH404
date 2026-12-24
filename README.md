@@ -21,6 +21,8 @@ I'm **`0xCLUTCH404`** (Selim O.), a first-year **Bachelor Cybersecurity student*
 
 My goal is to become a **penetration tester**, with a growing focus on **AI-assisted vulnerability assessment, web application security and offensive security**. I build hands-on cyber labs and web projects to turn theory into practical skills.
 
+I also maintain a separate public GitHub account with **1,700+ stars**.
+
 <details>
   <summary><b>More about me</b></summary>
 
