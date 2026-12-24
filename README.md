@@ -4,7 +4,7 @@
 
 <a href="https://github.com/0xCLUTCH404"><img src="https://readme-typing-svg.demolab.com?font=Architects+Daughter&size=50&duration=2600&pause=950&color=DC143C&center=true&vCenter=true&width=850&height=90&lines=Hey%21+I%27m+0xCLUTCH404;Future+Penetration+Tester;Offensive+Security+%7C+AI+Research" alt="Letter-by-letter animated introduction" /></a>
 
-<p><strong>Selim O. — Cybersecurity Bachelor Student</strong></p>
+<p><strong>Cybersecurity Bachelor Student</strong></p>
 
 <a href="https://github.com/0xCLUTCH404?tab=followers"><img src="https://img.shields.io/github/followers/0xCLUTCH404?label=Followers&style=for-the-badge&color=8b5cf6&labelColor=111827" alt="Followers" /></a>
 <a href="https://github.com/0xCLUTCH404?tab=repositories"><img src="https://img.shields.io/badge/Projects-GitHub-8b5cf6?style=for-the-badge&logo=github&logoColor=white&labelColor=111827" alt="Projects" /></a>
@@ -17,7 +17,7 @@
 
 <h2 align="left">Who Am I <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25" alt="Waving hand" /></h2>
 
-I'm **`0xCLUTCH404`** (Selim O.), a first-year **Bachelor Cybersecurity student**.
+I'm **`0xCLUTCH404`**, a first-year **Bachelor Cybersecurity student**.
 
 My goal is to become a **penetration tester**, with a growing focus on **AI-assisted vulnerability assessment, web application security and offensive security**. I build hands-on cyber labs and web projects to turn theory into practical skills.
 
