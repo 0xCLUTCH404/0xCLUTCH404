@@ -13,9 +13,9 @@
 
 ---
 
-<img align="right" width="190" src="https://raw.githubusercontent.com/0xCLUTCH404/0xCLUTCH404/main/assets/clutch-emblem.svg" alt="CLUTCH cybersecurity emblem" />
+<img width="28%" align="right" src="https://github.com/user-attachments/assets/e78e13fd-8c84-4c21-9471-79d5374d4a15" alt="Animated Anonymous emblem" />
 
-## Who Am I
+<h2 align="left">Who Am I <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25" alt="Waving hand" /></h2>
 
 I'm **`0xCLUTCH404`** (Selim O.), a first-year **Bachelor Cybersecurity student**.
 
