@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0f18,55:172032,100:6d28d9&height=180&section=header&text=0xCLUTCH404&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Cybersecurity%20%7C%20Offensive%20Security%20%7C%20AI&descAlignY=57&descSize=17" width="100%" alt="0xCLUTCH404 banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=3000&pause=900&color=AA88FF&center=true&vCenter=true&width=750&lines=Hey%2C+I%27m+0xCLUTCH404;Future+Penetration+Tester;Cybersecurity+%2B+AI+Research;Learning.+Building.+Securing." alt="Animated introduction" />
+<a href="https://github.com/0xCLUTCH404"><img src="https://readme-typing-svg.demolab.com?font=Architects+Daughter&size=50&duration=2600&pause=950&color=DC143C&center=true&vCenter=true&width=850&height=90&lines=Hey%21+I%27m+0xCLUTCH404;Future+Penetration+Tester;Offensive+Security+%7C+AI+Research" alt="Letter-by-letter animated introduction" /></a>
 
 <p><strong>Selim O. — Cybersecurity Bachelor Student</strong></p>
 
