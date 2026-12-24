@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=3000&pause=900&color=AA88FF&center=true&vCenter=true&width=750&lines=Hey%2C+I%27m+0xCLUTCH404;Future+Penetration+Tester;Cybersecurity+%2B+AI+Research;Learning.+Building.+Securing." alt="Animated introduction" />
 
-<p><strong>Selim O. — Cybersecurity Bachelor Student at Guardia Cybersecurity School</strong></p>
+<p><strong>Selim O. — Cybersecurity Bachelor Student</strong></p>
 
 <a href="https://github.com/0xCLUTCH404?tab=followers"><img src="https://img.shields.io/github/followers/0xCLUTCH404?label=Followers&style=for-the-badge&color=8b5cf6&labelColor=111827" alt="Followers" /></a>
 <a href="https://github.com/0xCLUTCH404?tab=repositories"><img src="https://img.shields.io/badge/Projects-GitHub-8b5cf6?style=for-the-badge&logo=github&logoColor=white&labelColor=111827" alt="Projects" /></a>
@@ -17,7 +17,7 @@
 
 ## Who Am I
 
-I'm **`0xCLUTCH404`** (Selim O.), a first-year **Bachelor Cybersecurity student at Guardia Cybersecurity School**.
+I'm **`0xCLUTCH404`** (Selim O.), a first-year **Bachelor Cybersecurity student**.
 
 My goal is to become a **penetration tester**, with a growing focus on **AI-assisted vulnerability assessment, web application security and offensive security**. I build hands-on cyber labs and web projects to turn theory into practical skills.
 
@@ -25,7 +25,7 @@ My goal is to become a **penetration tester**, with a growing focus on **AI-assi
   <summary><b>More about me</b></summary>
 
 - **Alias:** 0xCLUTCH404 / CLUTCH
-- **Education:** Bachelor Cybersecurity, Year 1 — Guardia Cybersecurity School
+- **Education:** Bachelor Cybersecurity, Year 1
 - **Goal:** Penetration testing and offensive security
 - **Focus:** Web security, network architecture, secure development, AI in cybersecurity
 - **Project work:** SoDevSec / SoDevWeb, GuardiHack cyber-crisis simulation
