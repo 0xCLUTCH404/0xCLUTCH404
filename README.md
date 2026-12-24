@@ -119,19 +119,15 @@ I also maintain a separate public GitHub account with **1,700+ stars**.
 
 ## GitHub Stats
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=0xCLUTCH404&show_icons=true&theme=radical&bg_color=00000000&hide_border=true&custom_title=GitHub%20Statistics&cache_seconds=21600" alt="GitHub stats" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xCLUTCH404&layout=compact&theme=radical&bg_color=00000000&hide_border=true&cache_seconds=21600" alt="Top languages" />
-
-</div>
-
-**GitHub activity over the past year** · checked on 25 December 2026 (UTC)
-
-| Contributions | Repositories with commits | Current streak | Longest streak in this period |
-| :---: | :---: | :---: | :---: |
-| 173 | 14 | 1 day | 1 day |
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=0xCLUTCH404&show_icons=false&theme=radical&bg_color=00000000&hide_border=true&custom_title=Statistics&cache_seconds=21600" width="620" alt="GitHub statistics for 0xCLUTCH404" />
+</p>
+<p align="center">
+  <img src="assets/github-streak.svg" width="620" alt="194 total GitHub contributions, current streak of 1 day and longest streak of 4 days, as of 24 December 2026 UTC" />
+</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xCLUTCH404&layout=compact&theme=radical&bg_color=00000000&hide_border=true&cache_seconds=21600" width="620" alt="Most used languages in 0xCLUTCH404 repositories" />
+</p>
 
 ---
 

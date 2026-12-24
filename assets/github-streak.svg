@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="268" viewBox="0 0 620 268" role="img">
+  <title>GitHub contribution streak for 0xCLUTCH404 as of 2026-12-24 UTC</title>
+  <desc>194 contributions, current streak 1, longest streak 4.</desc>
+  <rect x="2" y="2" width="616" height="264" rx="6" fill="#141321"/>
+  <path d="M207 39v193M413 39v193" fill="none" stroke="#aaa" stroke-width="1.5"/>
+  <circle cx="310" cy="99" r="55" fill="none" stroke="#fe428e" stroke-width="7"/>
+  <rect x="291" y="24" width="38" height="28" fill="#141321"/>
+  <path d="M311 28c6 7 11 12 11 18a12 12 0 0 1-24 0c0-4 2-8 6-12-1 6 1 7 3 6 3-2 4-5 4-12zm0 15c-3 3-5 5-5 8a5 5 0 0 0 10 0c0-3-2-5-5-8z" fill="#fe428e" fill-rule="evenodd"/>
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+    <g font-size="38" font-weight="700" fill="#fe428e">
+      <text x="104" y="110">194</text>
+      <text x="516" y="110">4</text>
+    </g>
+    <g fill="#f8d847" font-weight="700">
+      <text x="310" y="110" font-size="38">1</text>
+      <text x="310" y="192" font-size="18">Current Streak</text>
+    </g>
+    <g fill="#fe428e" font-size="18">
+      <text x="104" y="160">Total Contributions</text>
+      <text x="516" y="160">Longest Streak</text>
+    </g>
+    <g fill="#a9fef7" font-size="15">
+      <text x="104" y="201">Mar 31, 2021 - Present</text>
+      <text x="310" y="229">Dec 24</text>
+      <text x="516" y="201">Jun 21 – Jun 24, 2021</text>
+    </g>
+  </g>
+</svg>
