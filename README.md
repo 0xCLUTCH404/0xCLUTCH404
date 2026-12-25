@@ -179,11 +179,13 @@ I also maintain a separate public GitHub account with **1,700+ stars**.
 
 | Project | Overview | Resources |
 | :--- | :--- | :--- |
-| **GuardiHack — Cellule RSSI** | Interactive cyber-crisis decision simulator: phishing, ransomware and compromised third-party scenarios. | [Source](https://github.com/0xCLUTCH404/guardihack-rssi) · [Demo](https://0xclutch404.github.io/guardihack-rssi/) |
-| **EvidentyX interactive mockup** | Browser-based investigation prototype. | [Source](https://github.com/0xCLUTCH404/Maquette-pour-Aajax00) |
-| **JXB Panel** | Web interface prototype. | [Source](https://github.com/0xCLUTCH404/jxb-panel) |
+| **CLUTCH-WebAudit** | Python-based security auditing tool for inspecting HTTP security headers on explicitly authorized URLs. | [Source](https://github.com/0xCLUTCH404/CLUTCH-WebAudit) |
+| **CLUTCH-CTFLab** | Cybersecurity project dedicated to Capture The Flag challenges and practical security training. | [Source](https://github.com/0xCLUTCH404/CLUTCH-CTFLab) |
+| **GuardiHack — Cellule RSSI** | Interactive cyber-crisis simulator featuring three difficulty levels and realistic security scenarios. | [Source](https://github.com/0xCLUTCH404/guardihack-rssi) · [Demo](https://0xclutch404.github.io/guardihack-rssi/) |
+| **0xCLUTCH404** | Personal cybersecurity portfolio, technical learning roadmap, certifications and GitHub activity. | [Source](https://github.com/0xCLUTCH404/0xCLUTCH404) |
 
 ---
+
 
 ## GitHub Stats
 
