@@ -75,15 +75,15 @@ I also maintain a separate public GitHub account with **1,700+ stars**.
 <p align="left">
 <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite" />
 <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white" alt="Metasploit" />
-<img src="https://img.shields.io/badge/Cobalt_Strike-DC143C?style=for-the-badge" alt="Cobalt Strike" />
-<img src="https://img.shields.io/badge/Acunetix-6A1B9A?style=for-the-badge" alt="Acunetix" />
-<img src="https://img.shields.io/badge/Netsparker-FF6F00?style=for-the-badge" alt="Netsparker" />
-<img src="https://img.shields.io/badge/Nuclei-7C3AED?style=for-the-badge" alt="Nuclei" />
-<img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge" alt="Nmap" />
+<img src="assets/skill-badges/cobalt-strike.svg?v=20261225-pictograms" alt="Cobalt Strike" />
+<img src="assets/skill-badges/acunetix.svg?v=20261225-pictograms" alt="Acunetix" />
+<img src="assets/skill-badges/netsparker.svg?v=20261225-pictograms" alt="Netsparker" />
+<img src="assets/skill-badges/nuclei.svg?v=20261225-pictograms" alt="Nuclei" />
+<img src="assets/skill-badges/nmap.svg?v=20261225-pictograms" alt="Nmap" />
 <br />
 <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />
 <img src="https://img.shields.io/badge/SQLMap-CC0000?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQLMap" />
-<img src="https://img.shields.io/badge/BloodHound-DC143C?style=for-the-badge&logo=neo4j&logoColor=white" alt="BloodHound" />
+<img src="assets/skill-badges/bloodhound.svg?v=20261225-contrast" alt="BloodHound" />
 <img src="assets/skill-badges/ghidra.svg?v=20261225-contrast" alt="Ghidra" />
 <img src="https://img.shields.io/badge/Impacket-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Impacket" />
 <img src="https://img.shields.io/badge/OWASP_ZAP-00549E?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP ZAP" />
@@ -152,7 +152,7 @@ I also maintain a separate public GitHub account with **1,700+ stars**.
 <img src="https://img.shields.io/badge/BlackArch-212121?style=for-the-badge&logo=archlinux&logoColor=white" alt="BlackArch" />
 <img src="assets/skill-badges/windows-server.svg?v=20261225-contrast" alt="Windows Server" />
 <img src="https://img.shields.io/badge/pfSense-212121?style=for-the-badge&logo=freebsd&logoColor=white" alt="pfSense" />
-<img src="https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white" alt="VMware" />
+<img src="assets/skill-badges/vmware.svg?v=20261225-pictograms" alt="VMware" />
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
 <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
 <img src="assets/skill-badges/aws.svg?v=20261225-contrast" alt="AWS" />
