@@ -171,12 +171,9 @@ I also maintain a separate public GitHub account with **1,700+ stars**.
 
 ## Featured Projects
 
-| Project | Overview | Resources |
-| :--- | :--- | :--- |
-| **CLUTCH-WebAudit** | Python-based security auditing tool for inspecting HTTP security headers on explicitly authorized URLs. | [Source](https://github.com/0xCLUTCH404/CLUTCH-WebAudit) |
-| **CLUTCH-CTFLab** | Cybersecurity project dedicated to Capture The Flag challenges and practical security training. | [Source](https://github.com/0xCLUTCH404/CLUTCH-CTFLab) |
-| **GuardiHack — Cellule RSSI** | Interactive cyber-crisis simulator featuring three difficulty levels and realistic security scenarios. | [Source](https://github.com/0xCLUTCH404/guardihack-rssi) · [Demo](https://0xclutch404.github.io/guardihack-rssi/) |
-| **0xCLUTCH404** | Personal cybersecurity portfolio, technical learning roadmap, certifications and GitHub activity. | [Source](https://github.com/0xCLUTCH404/0xCLUTCH404) |
+- [**CLUTCH-WebAudit**](https://github.com/0xCLUTCH404/CLUTCH-WebAudit) inspects HTTP security headers on explicitly authorized URLs.
+- [**CLUTCH-CTFLab**](https://github.com/0xCLUTCH404/CLUTCH-CTFLab) documents CTF challenges and practical security training.
+- [**GuardiHack — Cellule RSSI**](https://github.com/0xCLUTCH404/guardihack-rssi) simulates cyber-crisis decisions across three difficulty levels. [Play the demo](https://0xclutch404.github.io/guardihack-rssi/).
 
 ---
 
