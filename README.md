@@ -135,6 +135,8 @@ I also maintain a separate public GitHub account with **1,700+ stars**.
 
 <div align="center">
 
+<img src="assets/contribution-snake-red.gif" width="100%" alt="Serpent rouge anime sur la grille des contributions GitHub" />
+
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=0xCLUTCH404&bg_color=0d1117&color=a78bfa&line=8b5cf6&point=ffffff&area=true&area_color=6d28d9&hide_border=true" alt="GitHub contribution activity graph" />
 
 </div>
