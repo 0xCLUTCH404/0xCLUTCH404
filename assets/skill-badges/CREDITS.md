@@ -23,4 +23,16 @@ Brand marks identify the named products. Other icons are pictograms.
 - [Windows Server](<https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/windows11/windows11-original.svg>)
 - [x64dbg](<https://raw.githubusercontent.com/lucide-icons/lucide/92e9f3192b35c5ef10375626234e68bf29afde52/icons/binary.svg>)
 
+- [Cobalt Strike](<https://raw.githubusercontent.com/lucide-icons/lucide/92e9f3192b35c5ef10375626234e68bf29afde52/icons/target.svg>) — illustrative pictogram, not the official brand mark.
+
+- [Acunetix](<https://raw.githubusercontent.com/lucide-icons/lucide/92e9f3192b35c5ef10375626234e68bf29afde52/icons/shield-check.svg>) — illustrative pictogram, not the official brand mark.
+
+- [Netsparker](<https://raw.githubusercontent.com/lucide-icons/lucide/92e9f3192b35c5ef10375626234e68bf29afde52/icons/scan-search.svg>) — illustrative pictogram, not the official brand mark.
+
+- [Nuclei](<https://raw.githubusercontent.com/lucide-icons/lucide/92e9f3192b35c5ef10375626234e68bf29afde52/icons/atom.svg>) — illustrative pictogram, not the official brand mark.
+
+- [Nmap](<https://raw.githubusercontent.com/lucide-icons/lucide/92e9f3192b35c5ef10375626234e68bf29afde52/icons/radar.svg>) — illustrative pictogram, not the official brand mark.
+
+- [VMware](<https://raw.githubusercontent.com/lucide-icons/lucide/92e9f3192b35c5ef10375626234e68bf29afde52/icons/layers.svg>) — illustrative pictogram, not the official brand mark.
+
 [Devicon license](LICENSE-Devicon.txt) · [Lucide license](LICENSE-Lucide.txt)
