@@ -55,6 +55,13 @@ I also maintain a separate public GitHub account with **1,700+ stars**.
 
 ---
 
+## Certifications
+
+<img src="https://img.shields.io/badge/CCSJP-Certified%20Cyber%20Security%20Junior%20Practitioner-ee0113?style=for-the-badge&labelColor=555555" alt="CCSJP - Certified Cyber Security Junior Practitioner" />
+<img src="https://img.shields.io/badge/CADP-Certified%20Active%20Directory%20PenTest-1687d9?style=for-the-badge&labelColor=555555" alt="CADP - Certified Active Directory PenTest" />
+
+---
+
 ## Arsenal & Skills
 
 **Learning roadmap — tools and technologies used, studied or planned for future practice (Bachelor to Master level).**
