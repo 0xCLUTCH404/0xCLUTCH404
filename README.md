@@ -14,9 +14,7 @@
 
 ---
 
-<img width="28%" align="right" src="https://github.com/user-attachments/assets/e78e13fd-8c84-4c21-9471-79d5374d4a15" alt="Animated Anonymous emblem" />
-
-<h2 align="left">Who Am I <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25" alt="Waving hand" /></h2>
+## Who Am I
 
 I'm **`0xCLUTCH404`**, a first-year **Bachelor Cybersecurity student**.
 
@@ -36,11 +34,7 @@ I also maintain a separate public GitHub account with **1,700+ stars**.
 
 </details>
 
-<br clear="right"/>
-
 ---
-
-<img align="right" width="190" src="https://raw.githubusercontent.com/0xCLUTCH404/0xCLUTCH404/6f77f2f2900310c75ecf5c2c28809b8ef4c1aed1/assets/clutch-terminal.svg" alt="CLUTCH terminal illustration" />
 
 ## Current Focus
 
@@ -51,8 +45,6 @@ I also maintain a separate public GitHub account with **1,700+ stars**.
 - 🌐 **Network security labs** — VLANs, pfSense, Windows Server, Active Directory and VMware
 
 `Status:` Cybersecurity student — building a pentesting portfolio
-
-<br clear="right"/>
 
 ---
 
@@ -82,18 +74,18 @@ I also maintain a separate public GitHub account with **1,700+ stars**.
 <img src="assets/skill-badges/nmap.svg?v=20261225-pictograms" alt="Nmap" />
 <br />
 <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />
-<img src="https://img.shields.io/badge/SQLMap-CC0000?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQLMap" />
+<img src="https://img.shields.io/badge/sqlmap-CC0000?style=for-the-badge" alt="sqlmap" />
 <img src="assets/skill-badges/bloodhound.svg?v=20261225-contrast" alt="BloodHound" />
 <img src="assets/skill-badges/ghidra.svg?v=20261225-contrast" alt="Ghidra" />
 <img src="https://img.shields.io/badge/Impacket-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Impacket" />
-<img src="https://img.shields.io/badge/OWASP_ZAP-00549E?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP ZAP" />
-<img src="https://img.shields.io/badge/Nikto-009688?style=for-the-badge&logo=alienware&logoColor=white" alt="Nikto" />
+<img src="https://img.shields.io/badge/ZAP-00549E?style=for-the-badge" alt="ZAP" />
+<img src="https://img.shields.io/badge/Nikto-009688?style=for-the-badge" alt="Nikto" />
 <br />
-<img src="https://img.shields.io/badge/Ffuf-E6B800?style=for-the-badge&logo=zcool&logoColor=white" alt="Ffuf" />
+<img src="https://img.shields.io/badge/ffuf-E6B800?style=for-the-badge" alt="ffuf" />
 <img src="https://img.shields.io/badge/Gobuster-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Gobuster" />
 <img src="https://img.shields.io/badge/Hashcat-616161?style=for-the-badge&logo=hashcat&logoColor=white" alt="Hashcat" />
-<img src="https://img.shields.io/badge/John_The_Ripper-B8860B?style=for-the-badge&logo=foobar2000&logoColor=white" alt="John The Ripper" />
-<img src="https://img.shields.io/badge/Hydra-26A69A?style=for-the-badge&logo=dragonframe&logoColor=white" alt="Hydra" />
+<img src="https://img.shields.io/badge/John_the_Ripper-B8860B?style=for-the-badge" alt="John the Ripper" />
+<img src="https://img.shields.io/badge/Hydra-26A69A?style=for-the-badge" alt="Hydra" />
 </p>
 
 ### Active Directory & Red Team
@@ -179,38 +171,19 @@ I also maintain a separate public GitHub account with **1,700+ stars**.
 
 ## Featured Projects
 
-| Project | Overview | Resources |
-| :--- | :--- | :--- |
-| **CLUTCH-WebAudit** | Python-based security auditing tool for inspecting HTTP security headers on explicitly authorized URLs. | [Source](https://github.com/0xCLUTCH404/CLUTCH-WebAudit) |
-| **CLUTCH-CTFLab** | Cybersecurity project dedicated to Capture The Flag challenges and practical security training. | [Source](https://github.com/0xCLUTCH404/CLUTCH-CTFLab) |
-| **GuardiHack — Cellule RSSI** | Interactive cyber-crisis simulator featuring three difficulty levels and realistic security scenarios. | [Source](https://github.com/0xCLUTCH404/guardihack-rssi) · [Demo](https://0xclutch404.github.io/guardihack-rssi/) |
-| **0xCLUTCH404** | Personal cybersecurity portfolio, technical learning roadmap, certifications and GitHub activity. | [Source](https://github.com/0xCLUTCH404/0xCLUTCH404) |
+- [**CLUTCH-WebAudit**](https://github.com/0xCLUTCH404/CLUTCH-WebAudit) inspects HTTP security headers on explicitly authorized URLs.
+- [**CLUTCH-CTFLab**](https://github.com/0xCLUTCH404/CLUTCH-CTFLab) documents CTF challenges and practical security training.
+- [**GuardiHack — Cellule RSSI**](https://github.com/0xCLUTCH404/guardihack-rssi) simulates cyber-crisis decisions across three difficulty levels. [Play the demo](https://0xclutch404.github.io/guardihack-rssi/).
 
 ---
 
-## GitHub Stats
+## GitHub Activity
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=0xCLUTCH404&show_icons=false&theme=radical&bg_color=00000000&hide_border=true&custom_title=Statistics&cache_seconds=21600&title_color=ff5864&text_color=f4e9ec&icon_color=ee0113&ring_color=ee0113" width="620" alt="GitHub statistics for 0xCLUTCH404" />
-</p>
-
-<p align="center">
-  <img src="assets/github-streak.svg" width="620" alt="GitHub contribution streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xCLUTCH404&layout=compact&theme=radical&bg_color=00000000&hide_border=true&cache_seconds=21600&title_color=ff5864&text_color=f4e9ec&icon_color=ee0113&ring_color=ee0113" width="620" alt="Most used languages in 0xCLUTCH404 repositories" />
-</p>
-
----
-
-## Contribution Graph
+[Live contribution history](https://github.com/0xCLUTCH404#user-content-contribution-graph) · [Public repositories](https://github.com/0xCLUTCH404?tab=repositories)
 
 <div align="center">
 
 <img src="assets/contribution-snake-red.svg" width="100%" alt="Animated red contribution snake" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=0xCLUTCH404&bg_color=0d1117&color=a78bfa&line=8b5cf6&point=ffffff&area=true&area_color=6d28d9&hide_border=true" alt="GitHub contribution activity graph" />
 
 </div>
 
