@@ -120,13 +120,13 @@ I also maintain a separate public GitHub account with **1,700+ stars**.
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=0xCLUTCH404&show_icons=false&theme=radical&bg_color=00000000&hide_border=true&custom_title=Statistics&cache_seconds=21600" width="620" alt="GitHub statistics for 0xCLUTCH404" />
+  <img src="https://github-readme-stats.vercel.app/api?username=0xCLUTCH404&show_icons=false&theme=radical&bg_color=00000000&hide_border=true&custom_title=Statistics&cache_seconds=21600&title_color=ff5864&text_color=f4e9ec&icon_color=ee0113&ring_color=ee0113" width="620" alt="GitHub statistics for 0xCLUTCH404" />
 </p>
 <p align="center">
-  <img src="assets/github-streak.svg" width="620" alt="194 total GitHub contributions, current streak of 1 day and longest streak of 4 days, as of 24 December 2026 UTC" />
+  <img src="assets/github-streak.svg" width="620" alt="211 contributions, current streak 2, longest streak 4." />
 </p>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xCLUTCH404&layout=compact&theme=radical&bg_color=00000000&hide_border=true&cache_seconds=21600" width="620" alt="Most used languages in 0xCLUTCH404 repositories" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xCLUTCH404&layout=compact&theme=radical&bg_color=00000000&hide_border=true&cache_seconds=21600&title_color=ff5864&text_color=f4e9ec&icon_color=ee0113&ring_color=ee0113" width="620" alt="Most used languages in 0xCLUTCH404 repositories" />
 </p>
 
 ---
