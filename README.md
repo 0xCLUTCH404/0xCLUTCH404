@@ -65,6 +65,7 @@ I also maintain a separate public GitHub account with **1,700+ stars**.
 ---
 
 
+
 ## Arsenal & Skills
 
 **Learning roadmap — tools and technologies used, studied or planned for future practice (Bachelor to Master level).**
@@ -72,50 +73,109 @@ I also maintain a separate public GitHub account with **1,700+ stars**.
 ### Offensive & Network Security
 
 <p align="left">
-<img src="assets/skill-badges-hybrid/burp-suite.svg" alt="Burp Suite" /> <img src="assets/skill-badges-hybrid/metasploit.svg" alt="Metasploit" /> <img src="assets/skill-badges-hybrid/cobalt-strike.svg" alt="Cobalt Strike" /> <img src="assets/skill-badges-hybrid/acunetix.svg" alt="Acunetix" /> <img src="assets/skill-badges-hybrid/netsparker.svg" alt="Netsparker" /> <img src="assets/skill-badges-hybrid/nuclei.svg" alt="Nuclei" /> <img src="assets/skill-badges-hybrid/nmap.svg" alt="Nmap" /><br />
-<img src="assets/skill-badges-hybrid/wireshark.svg" alt="Wireshark" /> <img src="assets/skill-badges-hybrid/sqlmap.svg" alt="SQLMap" /> <img src="assets/skill-badges-hybrid/bloodhound.svg" alt="BloodHound" /> <img src="assets/skill-badges-hybrid/ghidra.svg" alt="Ghidra" /> <img src="assets/skill-badges-hybrid/impacket.svg" alt="Impacket" /> <img src="assets/skill-badges-hybrid/owasp-zap.svg" alt="OWASP ZAP" /> <img src="assets/skill-badges-hybrid/nikto.svg" alt="Nikto" /><br />
-<img src="assets/skill-badges-hybrid/ffuf.svg" alt="Ffuf" /> <img src="assets/skill-badges-hybrid/gobuster.svg" alt="Gobuster" /> <img src="assets/skill-badges-hybrid/hashcat.svg" alt="Hashcat" /> <img src="assets/skill-badges-hybrid/john-the-ripper.svg" alt="John The Ripper" /> <img src="assets/skill-badges-hybrid/hydra.svg" alt="Hydra" />
+<img src="https://img.shields.io/badge/Burp_Suite-161B22?style=for-the-badge&logo=burpsuite&logoColor=FF6633" alt="Burp Suite" />
+<img src="https://img.shields.io/badge/Metasploit-161B22?style=for-the-badge&logo=metasploit&logoColor=2596CD" alt="Metasploit" />
+<img src="https://img.shields.io/badge/Cobalt_Strike-161B22?style=for-the-badge&labelColor=DC143C" alt="Cobalt Strike" />
+<img src="https://img.shields.io/badge/Acunetix-161B22?style=for-the-badge" alt="Acunetix" />
+<img src="https://img.shields.io/badge/Netsparker-161B22?style=for-the-badge" alt="Netsparker" />
+<img src="https://img.shields.io/badge/Nuclei-161B22?style=for-the-badge" alt="Nuclei" />
+<img src="https://img.shields.io/badge/Nmap-161B22?style=for-the-badge" alt="Nmap" />
+<br />
+<img src="https://img.shields.io/badge/Wireshark-161B22?style=for-the-badge&logo=wireshark&logoColor=1679A7" alt="Wireshark" />
+<img src="https://img.shields.io/badge/SQLMap-161B22?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="SQLMap" />
+<img src="https://img.shields.io/badge/BloodHound-161B22?style=for-the-badge&logo=neo4j&logoColor=DC143C" alt="BloodHound" />
+<img src="https://img.shields.io/badge/Ghidra-161B22?style=for-the-badge" alt="Ghidra" />
+<img src="https://img.shields.io/badge/Impacket-161B22?style=for-the-badge&logo=python&logoColor=3776AB" alt="Impacket" />
+<img src="https://img.shields.io/badge/OWASP_ZAP-161B22?style=for-the-badge&logo=owasp&logoColor=65AFFF" alt="OWASP ZAP" />
+<img src="https://img.shields.io/badge/Nikto-161B22?style=for-the-badge" alt="Nikto" />
+<br />
+<img src="https://img.shields.io/badge/Ffuf-161B22?style=for-the-badge" alt="Ffuf" />
+<img src="https://img.shields.io/badge/Gobuster-161B22?style=for-the-badge&logo=go&logoColor=00ADD8" alt="Gobuster" />
+<img src="https://img.shields.io/badge/Hashcat-161B22?style=for-the-badge" alt="Hashcat" />
+<img src="https://img.shields.io/badge/John_The_Ripper-161B22?style=for-the-badge" alt="John The Ripper" />
+<img src="https://img.shields.io/badge/Hydra-161B22?style=for-the-badge" alt="Hydra" />
 </p>
 
 ### Active Directory & Red Team
 
 <p align="left">
-<img src="assets/skill-badges-hybrid/bloodhound.svg" alt="BloodHound" /> <img src="assets/skill-badges-hybrid/impacket.svg" alt="Impacket" /> <img src="assets/skill-badges-hybrid/netexec.svg" alt="NetExec" /> <img src="assets/skill-badges-hybrid/kerberos.svg" alt="Kerberos" /> <img src="assets/skill-badges-hybrid/active-directory.svg" alt="Active Directory" />
+<img src="https://img.shields.io/badge/BloodHound-161B22?style=for-the-badge&logo=neo4j&logoColor=DC143C" alt="BloodHound" />
+<img src="https://img.shields.io/badge/Impacket-161B22?style=for-the-badge&logo=python&logoColor=3776AB" alt="Impacket" />
+<img src="https://img.shields.io/badge/NetExec-161B22?style=for-the-badge" alt="NetExec" />
+<img src="https://img.shields.io/badge/Kerberos-161B22?style=for-the-badge" alt="Kerberos" />
+<img src="https://img.shields.io/badge/Active_Directory-161B22?style=for-the-badge" alt="Active Directory" />
 </p>
 
 ### SAST & Code Analysis
 
 <p align="left">
-<img src="assets/skill-badges-hybrid/semgrep.svg" alt="Semgrep" /> <img src="assets/skill-badges-hybrid/codeql.svg" alt="CodeQL" /> <img src="assets/skill-badges-hybrid/sonarqube.svg" alt="SonarQube" /> <img src="assets/skill-badges-hybrid/snyk.svg" alt="Snyk" /> <img src="assets/skill-badges-hybrid/bandit.svg" alt="Bandit" /> <img src="assets/skill-badges-hybrid/trivy.svg" alt="Trivy" /> <img src="assets/skill-badges-hybrid/gitleaks.svg" alt="Gitleaks" />
+<img src="https://img.shields.io/badge/Semgrep-161B22?style=for-the-badge&logo=semgrep&logoColor=00A99D" alt="Semgrep" />
+<img src="https://img.shields.io/badge/CodeQL-161B22?style=for-the-badge&logo=github&logoColor=white" alt="CodeQL" />
+<img src="https://img.shields.io/badge/SonarQube-161B22?style=for-the-badge&logo=sonarqubeserver&logoColor=65AFFF" alt="SonarQube" />
+<img src="https://img.shields.io/badge/Snyk-161B22?style=for-the-badge&logo=snyk&logoColor=A78BFA" alt="Snyk" />
+<img src="https://img.shields.io/badge/Bandit-161B22?style=for-the-badge&logo=python&logoColor=3776AB" alt="Bandit" />
+<img src="https://img.shields.io/badge/Trivy-161B22?style=for-the-badge&logo=trivy&logoColor=65AFFF" alt="Trivy" />
+<img src="https://img.shields.io/badge/Gitleaks-161B22?style=for-the-badge" alt="Gitleaks" />
 </p>
 
 ### Reverse Engineering
 
 <p align="left">
-<img src="assets/skill-badges-hybrid/ghidra.svg" alt="Ghidra" /> <img src="assets/skill-badges-hybrid/frida.svg" alt="Frida" /> <img src="assets/skill-badges-hybrid/gdb.svg" alt="GDB" /> <img src="assets/skill-badges-hybrid/radare2.svg" alt="Radare2" /> <img src="assets/skill-badges-hybrid/x64dbg.svg" alt="x64dbg" />
+<img src="https://img.shields.io/badge/Ghidra-161B22?style=for-the-badge" alt="Ghidra" />
+<img src="https://img.shields.io/badge/Frida-161B22?style=for-the-badge&logo=frida&logoColor=EF6C00" alt="Frida" />
+<img src="https://img.shields.io/badge/GDB-161B22?style=for-the-badge&logo=gnu&logoColor=white" alt="GDB" />
+<img src="https://img.shields.io/badge/Radare2-161B22?style=for-the-badge" alt="Radare2" />
+<img src="https://img.shields.io/badge/x64dbg-161B22?style=for-the-badge" alt="x64dbg" />
 </p>
 
 ### Languages & Scripting
 
 <p align="left">
-<img src="assets/skill-badges-hybrid/python.svg" alt="Python" /> <img src="assets/skill-badges-hybrid/powershell.svg" alt="PowerShell" /> <img src="assets/skill-badges-hybrid/bash.svg" alt="Bash" /> <img src="assets/skill-badges-hybrid/javascript.svg" alt="JavaScript" /> <img src="assets/skill-badges-hybrid/html5.svg" alt="HTML5" /> <img src="assets/skill-badges-hybrid/css3.svg" alt="CSS3" /> <img src="assets/skill-badges-hybrid/sql.svg" alt="SQL" /> <img src="assets/skill-badges-hybrid/php.svg" alt="PHP" /> <img src="assets/skill-badges-hybrid/go.svg" alt="Go" /> <img src="assets/skill-badges-hybrid/cplusplus.svg" alt="C++" /> <img src="assets/skill-badges-hybrid/rust.svg" alt="Rust" /> <img src="assets/skill-badges-hybrid/assembly.svg" alt="Assembly" />
+<img src="https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
+<img src="https://img.shields.io/badge/PowerShell-161B22?style=for-the-badge&logo=powershell&logoColor=5391FE" alt="PowerShell" />
+<img src="https://img.shields.io/badge/Bash-161B22?style=for-the-badge&logo=gnubash&logoColor=4EAA25" alt="Bash" />
+<img src="https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+<img src="https://img.shields.io/badge/HTML5-161B22?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-161B22?style=for-the-badge&logo=css&logoColor=1572B6" alt="CSS3" />
+<img src="https://img.shields.io/badge/SQL-161B22?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="SQL" />
+<img src="https://img.shields.io/badge/PHP-161B22?style=for-the-badge&logo=php&logoColor=777BB4" alt="PHP" />
+<img src="https://img.shields.io/badge/Go-161B22?style=for-the-badge&logo=go&logoColor=00ADD8" alt="Go" />
+<img src="https://img.shields.io/badge/C%2B%2B-161B22?style=for-the-badge&logo=cplusplus&logoColor=659AD2" alt="C++" />
+<img src="https://img.shields.io/badge/Rust-161B22?style=for-the-badge&logo=rust&logoColor=CE422B" alt="Rust" />
+<img src="https://img.shields.io/badge/Assembly-161B22?style=for-the-badge" alt="Assembly" />
 </p>
 
 ### Platforms & Environment
 
 <p align="left">
-<img src="assets/skill-badges-hybrid/kali-linux.svg" alt="Kali Linux" /> <img src="assets/skill-badges-hybrid/blackarch.svg" alt="BlackArch" /> <img src="assets/skill-badges-hybrid/windows-server.svg" alt="Windows Server" /> <img src="assets/skill-badges-hybrid/pfsense.svg" alt="pfSense" /> <img src="assets/skill-badges-hybrid/vmware.svg" alt="VMware" /> <img src="assets/skill-badges-hybrid/docker.svg" alt="Docker" /> <img src="assets/skill-badges-hybrid/kubernetes.svg" alt="Kubernetes" /> <img src="assets/skill-badges-hybrid/aws.svg" alt="AWS" /> <img src="assets/skill-badges-hybrid/azure.svg" alt="Azure" /> <img src="assets/skill-badges-hybrid/git.svg" alt="Git" />
+<img src="https://img.shields.io/badge/Kali_Linux-161B22?style=for-the-badge&logo=kalilinux&logoColor=557C94" alt="Kali Linux" />
+<img src="https://img.shields.io/badge/BlackArch-161B22?style=for-the-badge&logo=archlinux&logoColor=1793D1" alt="BlackArch" />
+<img src="https://img.shields.io/badge/Windows_Server-161B22?style=for-the-badge" alt="Windows Server" />
+<img src="https://img.shields.io/badge/pfSense-161B22?style=for-the-badge&logo=freebsd&logoColor=white" alt="pfSense" />
+<img src="https://img.shields.io/badge/VMware-161B22?style=for-the-badge&logo=vmware&logoColor=white" alt="VMware" />
+<img src="https://img.shields.io/badge/Docker-161B22?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
+<img src="https://img.shields.io/badge/Kubernetes-161B22?style=for-the-badge&logo=kubernetes&logoColor=326CE5" alt="Kubernetes" />
+<img src="https://img.shields.io/badge/AWS-161B22?style=for-the-badge" alt="AWS" />
+<img src="https://img.shields.io/badge/Azure-161B22?style=for-the-badge" alt="Azure" />
+<img src="https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
 </p>
 
 ### AI & Security Research
 
 <p align="left">
-<img src="assets/skill-badges-hybrid/llm-security.svg" alt="LLM Security" /> <img src="assets/skill-badges-hybrid/ai-pentesting.svg" alt="AI Pentesting" /> <img src="assets/skill-badges-hybrid/prompt-injection.svg" alt="Prompt Injection" /> <img src="assets/skill-badges-hybrid/ollama.svg" alt="Ollama" /> <img src="assets/skill-badges-hybrid/hugging-face.svg" alt="Hugging Face" /> <img src="assets/skill-badges-hybrid/pytorch.svg" alt="PyTorch" /> <img src="assets/skill-badges-hybrid/fabric.svg" alt="Fabric" />
+<img src="https://img.shields.io/badge/LLM_Security-161B22?style=for-the-badge" alt="LLM Security" />
+<img src="https://img.shields.io/badge/AI_Pentesting-161B22?style=for-the-badge" alt="AI Pentesting" />
+<img src="https://img.shields.io/badge/Prompt_Injection-161B22?style=for-the-badge" alt="Prompt Injection" />
+<img src="https://img.shields.io/badge/Ollama-161B22?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
+<img src="https://img.shields.io/badge/Hugging_Face-161B22?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="Hugging Face" />
+<img src="https://img.shields.io/badge/PyTorch-161B22?style=for-the-badge&logo=pytorch&logoColor=EE4C2C" alt="PyTorch" />
+<img src="https://img.shields.io/badge/Fabric-161B22?style=for-the-badge" alt="Fabric" />
 </p>
 
 <sub>These badges represent a learning roadmap, not a claim of mastery or certification.</sub>
 
 ---
+
 
 
 ## Featured Projects
