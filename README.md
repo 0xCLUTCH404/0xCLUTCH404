@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0f18,55:270d18,100:b51030&height=180&section=header&text=0xCLUTCH404&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Cybersecurity%20%7C%20Offensive%20Security%20%7C%20AI&descAlignY=57&descSize=17" width="100%" alt="0xCLUTCH404 banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0f18,55:39060c,100:ee0113&height=180&section=header&text=0xCLUTCH404&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Cybersecurity%20%7C%20Offensive%20Security%20%7C%20AI&descAlignY=57&descSize=17" width="100%" alt="0xCLUTCH404 banner" />
 
 <a href="https://github.com/0xCLUTCH404"><img src="https://readme-typing-svg.demolab.com?font=Architects+Daughter&size=50&duration=2600&pause=950&color=DC143C&center=true&vCenter=true&width=850&height=90&lines=Hey%21+I%27m+0xCLUTCH404;Future+Penetration+Tester;Offensive+Security+%7C+AI+Research" alt="Letter-by-letter animated introduction" /></a>
 
