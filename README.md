@@ -58,6 +58,16 @@ I also maintain a separate public GitHub account with **1,700+ stars**.
 ---
 
 
+## Open Source Contributions
+
+- **OWASP Cheat Sheet Series** · [Docker privilege limits #3352](https://github.com/OWASP/CheatSheetSeries/pull/3352) · [XSS URL encoding guidance #3353](https://github.com/OWASP/CheatSheetSeries/pull/3353)
+- **Semgrep Rules** · [Detect Python `exit()` calls without arguments #4294](https://github.com/semgrep/semgrep-rules/pull/4294)
+- **Nuclei Templates** · [Improve Akamai cache-header detection #18677](https://github.com/projectdiscovery/nuclei-templates/pull/18677) · [Contributor profile #18678](https://github.com/projectdiscovery/nuclei-templates/pull/18678)
+- **HackTricks** · [Document Distroless debug image variants #3796](https://github.com/HackTricks-wiki/hacktricks/pull/3796)
+- **First Contributions** · [Contributor list entry #130616](https://github.com/firstcontributions/first-contributions/pull/130616) (merged)
+
+---
+
 ## Arsenal & Skills
 
 **Learning roadmap — tools and technologies used, studied or planned for future practice (Bachelor to Master level).**
