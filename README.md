@@ -6,8 +6,8 @@
 
 <p><strong>Cybersecurity Bachelor Student</strong></p>
 
-<a href="https://github.com/0xCLUTCH404?tab=followers"><img src="https://img.shields.io/github/followers/0xCLUTCH404?label=Followers&style=for-the-badge&color=8b5cf6&labelColor=111827" alt="Followers" /></a>
-<a href="https://github.com/0xCLUTCH404?tab=repositories"><img src="https://img.shields.io/badge/Projects-GitHub-8b5cf6?style=for-the-badge&logo=github&logoColor=white&labelColor=111827" alt="Projects" /></a>
+<a href="https://github.com/0xCLUTCH404?tab=followers"><img src="https://img.shields.io/github/followers/0xCLUTCH404?label=Followers&style=for-the-badge&color=ee0113&labelColor=111827" alt="Followers" /></a>
+<a href="https://github.com/0xCLUTCH404?tab=repositories"><img src="https://img.shields.io/badge/Projects-GitHub-ee0113?style=for-the-badge&logo=github&logoColor=white&labelColor=111827" alt="Projects" /></a>
 
 </div>
 
