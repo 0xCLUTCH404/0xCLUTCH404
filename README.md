@@ -39,7 +39,7 @@ I also maintain a separate public GitHub account with **1,700+ stars**.
 
 ---
 
-<img align="right" width="190" src="https://raw.githubusercontent.com/0xCLUTCH404/0xCLUTCH404/main/assets/clutch-terminal.svg" alt="CLUTCH terminal illustration" />
+<img align="right" width="190" src="https://raw.githubusercontent.com/0xCLUTCH404/0xCLUTCH404/6f77f2f2900310c75ecf5c2c28809b8ef4c1aed1/assets/clutch-terminal.svg" alt="CLUTCH terminal illustration" />
 
 ## Current Focus
 
