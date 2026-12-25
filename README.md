@@ -145,10 +145,10 @@ I also maintain a separate public GitHub account with **1,700+ stars**.
 
 *Build in public. Learn with purpose. Test with permission.*
 
-<img src="https://komarev.com/ghpvc/?username=0xCLUTCH404&label=Profile%20Views&color=6d28d9&style=flat-square" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=0xCLUTCH404&label=Profile%20Views&color=ee0113&style=flat-square" alt="Profile views" />
 
 <a href="https://github.com/0xCLUTCH404"><img src="https://img.shields.io/badge/GitHub-0xCLUTCH404-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6d28d9,100:0b0f18&height=100&section=footer" width="100%" alt="Footer decoration" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ee0113,55:39060c,100:0b0f18&height=100&section=footer" width="100%" alt="Footer decoration" />
