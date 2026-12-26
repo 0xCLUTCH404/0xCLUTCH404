@@ -36,6 +36,23 @@ I also maintain a separate public GitHub account with **1,700+ stars**.
 
 ---
 
+## Featured Projects
+
+- [**CLUTCH-CTFLab**](https://github.com/0xCLUTCH404/CLUTCH-CTFLab) — French-language cybersecurity quiz with 60 progressively harder challenges, explanations, and first-try scoring. [Download the offline demo](https://github.com/0xCLUTCH404/CLUTCH-CTFLab/archive/refs/heads/main.zip), extract the archive, and open `index.html`.
+- [**GuardiHack — Cellule RSSI**](https://github.com/0xCLUTCH404/guardihack-rssi) — Make decisions in three cyber crisis scenarios. [Play the demo](https://0xclutch404.github.io/guardihack-rssi/).
+- [**CLUTCH-WebAudit**](https://github.com/0xCLUTCH404/CLUTCH-WebAudit) — Inspect HTTP security headers and cookie attributes for an authorized URL.
+
+---
+
+## Open Source Contributions
+
+- **OWASP Cheat Sheet Series** · [PR #3352, merged](https://github.com/OWASP/CheatSheetSeries/pull/3352) — Clarified the scope of Docker's `no-new-privileges` setting.
+- **HackTricks** · [PR #3796, merged](https://github.com/HackTricks-wiki/hacktricks/pull/3796) — Clarified which Distroless image tags include a shell.
+- **First Contributions** · [PR #130616, merged](https://github.com/firstcontributions/first-contributions/pull/130616) — Added my contributor entry.
+- **Other submissions** · [OWASP #3353](https://github.com/OWASP/CheatSheetSeries/pull/3353) · [Semgrep #4294](https://github.com/semgrep/semgrep-rules/pull/4294) · [Nuclei Templates #18677](https://github.com/projectdiscovery/nuclei-templates/pull/18677) · [Nuclei Templates #18678](https://github.com/projectdiscovery/nuclei-templates/pull/18678)
+
+---
+
 ## Current Focus
 
 - 🔴 **Web application security** — OWASP Top 10, testing methodologies and secure coding
@@ -57,16 +74,6 @@ I also maintain a separate public GitHub account with **1,700+ stars**.
 
 ---
 
-
-## Open Source Contributions
-
-- **OWASP Cheat Sheet Series** · [Docker privilege limits #3352](https://github.com/OWASP/CheatSheetSeries/pull/3352) · [XSS URL encoding guidance #3353](https://github.com/OWASP/CheatSheetSeries/pull/3353)
-- **Semgrep Rules** · [Detect Python `exit()` calls without arguments #4294](https://github.com/semgrep/semgrep-rules/pull/4294)
-- **Nuclei Templates** · [Improve Akamai cache-header detection #18677](https://github.com/projectdiscovery/nuclei-templates/pull/18677) · [Contributor profile #18678](https://github.com/projectdiscovery/nuclei-templates/pull/18678)
-- **HackTricks** · [Document Distroless debug image variants #3796](https://github.com/HackTricks-wiki/hacktricks/pull/3796)
-- **First Contributions** · [Contributor list entry #130616](https://github.com/firstcontributions/first-contributions/pull/130616) (merged)
-
----
 
 ## Arsenal & Skills
 
@@ -178,14 +185,6 @@ I also maintain a separate public GitHub account with **1,700+ stars**.
 
 ---
 
-
-## Featured Projects
-
-- [**CLUTCH-WebAudit**](https://github.com/0xCLUTCH404/CLUTCH-WebAudit) inspects HTTP security headers on explicitly authorized URLs.
-- [**CLUTCH-CTFLab**](https://github.com/0xCLUTCH404/CLUTCH-CTFLab) documents CTF challenges and practical security training.
-- [**GuardiHack — Cellule RSSI**](https://github.com/0xCLUTCH404/guardihack-rssi) simulates cyber-crisis decisions across three difficulty levels. [Play the demo](https://0xclutch404.github.io/guardihack-rssi/).
-
----
 
 ## GitHub Stats
 
