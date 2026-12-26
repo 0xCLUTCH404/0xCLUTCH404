@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="217" viewBox="0 0 620 217" role="img">
+<title>Statistics</title>
+<rect x="1" y="1" width="618" height="215" rx="14" fill="#191218" stroke="#57313a"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+<text x="26" y="42" font-size="24" fill="#ff5864">Statistics</text>
+<text x="26" y="78" font-size="17" fill="#f4e9ec">Original public repositories</text>
+<g text-anchor="end"><text x="594" y="78" font-size="19" fill="#ff7780">13</text></g>
+<text x="26" y="113" font-size="17" fill="#f4e9ec">Stars on those repositories</text>
+<g text-anchor="end"><text x="594" y="113" font-size="19" fill="#ff7780">13</text></g>
+<text x="26" y="148" font-size="17" fill="#f4e9ec">Followers</text>
+<g text-anchor="end"><text x="594" y="148" font-size="19" fill="#ff7780">2</text></g>
+<text x="26" y="197" font-size="13" fill="#c7aab0">Public GitHub data • Snapshot 2026-12-26</text>
+</g>
+</svg>

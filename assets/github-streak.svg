@@ -1,28 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="620" height="268" viewBox="0 0 620 268" role="img">
-  <title>GitHub contribution streak for 0xCLUTCH404 as of 2026-12-25 UTC</title>
-  <desc>211 contributions, current streak 2, longest streak 4.</desc>
-  <rect x="2" y="2" width="616" height="264" rx="6" fill="#191218"/>
-  <path d="M207 39v193M413 39v193" fill="none" stroke="#aaa" stroke-width="1.5"/>
-  <circle cx="310" cy="99" r="55" fill="none" stroke="#ff5864" stroke-width="7"/>
-  <rect x="291" y="24" width="38" height="28" fill="#191218"/>
-  <path d="M311 28c6 7 11 12 11 18a12 12 0 0 1-24 0c0-4 2-8 6-12-1 6 1 7 3 6 3-2 4-5 4-12zm0 15c-3 3-5 5-5 8a5 5 0 0 0 10 0c0-3-2-5-5-8z" fill="#ff5864" fill-rule="evenodd"/>
-  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
-    <g font-size="38" font-weight="700" fill="#ff5864">
-      <text x="104" y="110">211</text>
-      <text x="516" y="110">4</text>
-    </g>
-    <g fill="#ffffff" font-weight="700">
-      <text x="310" y="110" font-size="38">2</text>
-      <text x="310" y="192" font-size="18">Current Streak</text>
-    </g>
-    <g fill="#ff5864" font-size="18">
-      <text x="104" y="160">Total Contributions</text>
-      <text x="516" y="160">Longest Streak</text>
-    </g>
-    <g fill="#f4e9ec" font-size="15">
-      <text x="104" y="201">Mar 31, 2021 - Present</text>
-      <text x="310" y="229">Dec 24 – Dec 25</text>
-      <text x="516" y="201">Jun 21 – Jun 24, 2021</text>
-    </g>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="217" viewBox="0 0 620 217" role="img">
+<title>Contribution streak</title>
+<rect x="1" y="1" width="618" height="215" rx="14" fill="#191218" stroke="#57313a"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+<text x="26" y="42" font-size="24" fill="#ff5864">Contribution streak</text>
+<text x="26" y="78" font-size="17" fill="#f4e9ec">Contributions shown</text>
+<g text-anchor="end"><text x="594" y="78" font-size="19" fill="#ff7780">357</text></g>
+<text x="26" y="113" font-size="17" fill="#f4e9ec">Current streak (days)</text>
+<g text-anchor="end"><text x="594" y="113" font-size="19" fill="#ff7780">3</text></g>
+<text x="26" y="148" font-size="17" fill="#f4e9ec">Longest streak (days)</text>
+<g text-anchor="end"><text x="594" y="148" font-size="19" fill="#ff7780">3</text></g>
+<text x="26" y="197" font-size="13" fill="#c7aab0">Public profile calendar • 2025-12-21 to 2026-12-26</text>
+</g>
 </svg>

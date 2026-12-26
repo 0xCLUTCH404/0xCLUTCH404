@@ -187,6 +187,20 @@ I also maintain a separate public GitHub account with **1,700+ stars**.
 
 ---
 
+## GitHub Stats
+
+<div align="center">
+
+<img src="assets/github-stats.svg" width="620" alt="GitHub statistics from public repository data" />
+
+<img src="assets/github-streak.svg" width="620" alt="Contribution streak from the public GitHub calendar" />
+
+<img src="assets/github-languages.svg" width="620" alt="Primary languages across original public repositories" />
+
+</div>
+
+---
+
 ## GitHub Activity
 
 [Live contribution history](https://github.com/0xCLUTCH404#user-content-contribution-graph) · [Public repositories](https://github.com/0xCLUTCH404?tab=repositories)

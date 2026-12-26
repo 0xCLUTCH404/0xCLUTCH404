@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="252" viewBox="0 0 620 252" role="img">
+<title>Most used languages</title>
+<rect x="1" y="1" width="618" height="250" rx="14" fill="#191218" stroke="#57313a"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+<text x="26" y="42" font-size="24" fill="#ff5864">Most used languages</text>
+<text x="26" y="78" font-size="17" fill="#f4e9ec">Python</text>
+<g text-anchor="end"><text x="594" y="78" font-size="19" fill="#ff7780">7</text></g>
+<text x="26" y="113" font-size="17" fill="#f4e9ec">JavaScript</text>
+<g text-anchor="end"><text x="594" y="113" font-size="19" fill="#ff7780">2</text></g>
+<text x="26" y="148" font-size="17" fill="#f4e9ec">HTML</text>
+<g text-anchor="end"><text x="594" y="148" font-size="19" fill="#ff7780">2</text></g>
+<text x="26" y="183" font-size="17" fill="#f4e9ec">Rust</text>
+<g text-anchor="end"><text x="594" y="183" font-size="19" fill="#ff7780">1</text></g>
+<text x="26" y="232" font-size="13" fill="#c7aab0">Primary language per original public repository • Snapshot 2026-12-26</text>
+</g>
+</svg>
