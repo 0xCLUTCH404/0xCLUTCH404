@@ -38,7 +38,7 @@ I also maintain a separate public GitHub account with **1,700+ stars**.
 
 ## Featured Projects
 
-- [**CLUTCH-CTFLab**](https://github.com/0xCLUTCH404/CLUTCH-CTFLab) — French-language cybersecurity quiz with 60 progressively harder challenges, explanations, and first-try scoring. [Download the offline demo](https://github.com/0xCLUTCH404/CLUTCH-CTFLab/archive/refs/heads/main.zip), extract the archive, and open `index.html`.
+- [**CLUTCH-CTFLab**](https://github.com/0xCLUTCH404/CLUTCH-CTFLab) — French-language cybersecurity quiz with 60 progressively harder challenges, explanations, and first-try scoring. [Play online](https://patch.gg/play/0xclutch404/clutch-ctflab) · [Download the offline demo](https://github.com/0xCLUTCH404/CLUTCH-CTFLab/archive/refs/heads/main.zip), extract the archive, and open `index.html`.
 - [**GuardiHack — Cellule RSSI**](https://github.com/0xCLUTCH404/guardihack-rssi) — Make decisions in three cyber crisis scenarios. [Play the demo](https://0xclutch404.github.io/guardihack-rssi/).
 - [**CLUTCH-WebAudit**](https://github.com/0xCLUTCH404/CLUTCH-WebAudit) — Inspect HTTP security headers and cookie attributes for an authorized URL.
 
