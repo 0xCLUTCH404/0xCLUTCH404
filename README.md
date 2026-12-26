@@ -195,7 +195,7 @@ I also maintain a separate public GitHub account with **1,700+ stars**.
 
 <img src="assets/github-streak.svg" width="620" alt="Contribution streak from the public GitHub calendar" />
 
-<img src="assets/github-languages.svg" width="620" alt="Primary languages across original public repositories" />
+<img src="assets/github-languages.svg" width="620" alt="Language byte shares across original public repositories" />
 
 </div>
 

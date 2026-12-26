@@ -1,14 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="620" height="217" viewBox="0 0 620 217" role="img">
-<title>Contribution streak</title>
-<rect x="1" y="1" width="618" height="215" rx="14" fill="#191218" stroke="#57313a"/>
-<g font-family="Segoe UI, Arial, sans-serif">
-<text x="26" y="42" font-size="24" fill="#ff5864">Contribution streak</text>
-<text x="26" y="78" font-size="17" fill="#f4e9ec">Contributions shown</text>
-<g text-anchor="end"><text x="594" y="78" font-size="19" fill="#ff7780">357</text></g>
-<text x="26" y="113" font-size="17" fill="#f4e9ec">Current streak (days)</text>
-<g text-anchor="end"><text x="594" y="113" font-size="19" fill="#ff7780">3</text></g>
-<text x="26" y="148" font-size="17" fill="#f4e9ec">Longest streak (days)</text>
-<g text-anchor="end"><text x="594" y="148" font-size="19" fill="#ff7780">3</text></g>
-<text x="26" y="197" font-size="13" fill="#c7aab0">Public profile calendar • 2025-12-21 to 2026-12-26</text>
-</g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="228" viewBox="0 0 510 228" role="img"><title>Contribution streak</title><g font-family="Segoe UI, Arial, sans-serif"><rect width="510" height="218" rx="8" fill="#171523"/><path d="M165 30v157m180-157v157" stroke="#a9a8b8"/><circle cx="255" cy="83" r="44" stroke="#ff4088" stroke-width="6" fill="none"/><path d="M254 28c6 7 11 12 11 18a10 10 0 0 1-20 0c0-5 4-9 5-13 1 5 5 4 4-5z" fill="#ff4088" stroke="#171523" stroke-width="3"/><text x="83" y="89" text-anchor="middle" font-size="29" font-weight="700" fill="#ff4088">357</text><text x="83" y="129" text-anchor="middle" font-size="15" font-weight="500" fill="#ff4088">Total Contributions</text><text x="255" y="92" text-anchor="middle" font-size="29" font-weight="700" fill="#ffdc45">3</text><text x="255" y="155" text-anchor="middle" font-size="15" font-weight="700" fill="#ffdc45">Current Streak</text><text x="428" y="89" text-anchor="middle" font-size="29" font-weight="700" fill="#ff4088">3</text><text x="428" y="129" text-anchor="middle" font-size="15" font-weight="500" fill="#ff4088">Longest Streak</text><text x="255" y="187" text-anchor="middle" font-size="12" font-weight="500" fill="#a5f5f2">Public calendar · 2025-12-21 to 2026-12-26</text></g></svg>
