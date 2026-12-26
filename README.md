@@ -189,15 +189,17 @@ I also maintain a separate public GitHub account with **1,700+ stars**.
 
 ## GitHub Stats
 
-<div align="center">
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=0xCLUTCH404&show_icons=false&theme=radical&bg_color=00000000&hide_border=true&custom_title=Statistics&cache_seconds=21600&title_color=ff5864&text_color=f4e9ec&icon_color=ee0113&ring_color=ee0113" width="620" alt="GitHub statistics for 0xCLUTCH404" />
+</p>
 
-<img src="assets/github-stats.svg" width="620" alt="GitHub statistics from public repository data" />
+<p align="center">
+  <img src="assets/github-streak.svg" width="620" alt="GitHub contribution streak" />
+</p>
 
-<img src="assets/github-streak.svg" width="620" alt="Contribution streak from the public GitHub calendar" />
-
-<img src="assets/github-languages.svg" width="620" alt="Language byte shares across original public repositories" />
-
-</div>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xCLUTCH404&layout=compact&theme=radical&bg_color=00000000&hide_border=true&cache_seconds=21600&title_color=ff5864&text_color=f4e9ec&icon_color=ee0113&ring_color=ee0113" width="620" alt="Most used languages in 0xCLUTCH404 repositories" />
+</p>
 
 ---
 
