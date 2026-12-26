@@ -14,7 +14,7 @@
 
 ---
 
-## Who Am I
+## Who Am I 👋
 
 I'm **`0xCLUTCH404`**, a first-year **Bachelor Cybersecurity student**.
 
