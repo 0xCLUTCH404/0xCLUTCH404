@@ -58,7 +58,7 @@ The CLUTCH desktop collection uses a shared red, white and black design. Existin
 | [CLUTCH-WebAudit](https://github.com/0xCLUTCH404/CLUTCH-WebAudit) | [Windows build](https://github.com/0xCLUTCH404/CLUTCH-WebAudit/actions/runs/52132111577) |
 | [CLUTCH-CTFLab](https://github.com/0xCLUTCH404/CLUTCH-CTFLab) | [Windows build](https://github.com/0xCLUTCH404/CLUTCH-CTFLab/actions/runs/52132248033) |
 | [guardihack-rssi](https://github.com/0xCLUTCH404/guardihack-rssi) | [Windows build](https://github.com/0xCLUTCH404/guardihack-rssi/actions/runs/52132479451) |
-| [CLUTCH-SecureVault](https://github.com/0xCLUTCH404/CLUTCH-SecureVault) | [Preview under validation](https://github.com/0xCLUTCH404/CLUTCH-SecureVault/pull/15) |
+| [CLUTCH-SecureVault](https://github.com/0xCLUTCH404/CLUTCH-SecureVault) | [Windows build (experimental)](https://github.com/0xCLUTCH404/CLUTCH-SecureVault/actions/runs/52132677986) |
 
 Artifacts are time-limited; if expired, check the latest successful [Actions workflows](https://github.com/0xCLUTCH404?tab=repositories). Web-based desktop editions require the Edge WebView2 Runtime and use private sessions. SecureVault remains experimental and requires independent review before handling real secrets.
 
