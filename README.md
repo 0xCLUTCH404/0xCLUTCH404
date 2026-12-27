@@ -46,18 +46,18 @@ I also maintain a separate public GitHub account with **1,700+ stars**.
 
 ## Windows Desktop Editions
 
-The CLUTCH desktop collection uses a shared red, white and black design. Existing command-line and browser editions remain available. Download the Windows artifact from a successful GitHub Actions run (GitHub login required), extract the archive and launch the unsigned executable. Source-based launch and build instructions are also in each repository.
+The CLUTCH desktop collection uses a shared red, white and black design. Existing command-line and browser editions remain available. Download the unsigned `.exe` and `SHA256SUMS.txt` from the linked GitHub pre-release; verify the checksum before running. Where a preview release is not yet available, the linked successful GitHub Actions run provides a time-limited artifact (GitHub login required). These are preview builds, not production-ready or independently security-certified releases. Source-based launch and build instructions are in each repository.
 
 | Project | Windows desktop |
 | :--- | :--- |
-| [CLUTCH-HashLab](https://github.com/0xCLUTCH404/CLUTCH-HashLab) | [Windows build](https://github.com/0xCLUTCH404/CLUTCH-HashLab/actions/runs/52162729272) |
-| [CLUTCH-NetMapper](https://github.com/0xCLUTCH404/CLUTCH-NetMapper) | [Windows build](https://github.com/0xCLUTCH404/CLUTCH-NetMapper/actions/runs/52162749500) |
-| [CLUTCH-LogAnalyzer](https://github.com/0xCLUTCH404/CLUTCH-LogAnalyzer) | [Windows build](https://github.com/0xCLUTCH404/CLUTCH-LogAnalyzer/actions/runs/52162760898) |
-| [CLUTCH-AI-Pentest](https://github.com/0xCLUTCH404/CLUTCH-AI-Pentest) | [Windows build](https://github.com/0xCLUTCH404/CLUTCH-AI-Pentest/actions/runs/52162753789) |
-| [CLUTCH-DevSecOps](https://github.com/0xCLUTCH404/CLUTCH-DevSecOps) | [Windows build](https://github.com/0xCLUTCH404/CLUTCH-DevSecOps/actions/runs/52162779748) |
-| [CLUTCH-WebAudit](https://github.com/0xCLUTCH404/CLUTCH-WebAudit) | [Windows build](https://github.com/0xCLUTCH404/CLUTCH-WebAudit/actions/runs/52162774600) |
-| [CLUTCH-CTFLab](https://github.com/0xCLUTCH404/CLUTCH-CTFLab) | [Windows build](https://github.com/0xCLUTCH404/CLUTCH-CTFLab/actions/runs/52162769327) |
-| [guardihack-rssi](https://github.com/0xCLUTCH404/guardihack-rssi) | [Windows build](https://github.com/0xCLUTCH404/guardihack-rssi/actions/runs/52162739000) |
+| [CLUTCH-HashLab](https://github.com/0xCLUTCH404/CLUTCH-HashLab) | [Windows preview](https://github.com/0xCLUTCH404/CLUTCH-HashLab/releases/tag/desktop-preview-2026-12-27) |
+| [CLUTCH-NetMapper](https://github.com/0xCLUTCH404/CLUTCH-NetMapper) | [Windows preview](https://github.com/0xCLUTCH404/CLUTCH-NetMapper/releases/tag/desktop-preview-2026-12-27) |
+| [CLUTCH-LogAnalyzer](https://github.com/0xCLUTCH404/CLUTCH-LogAnalyzer) | [Windows preview](https://github.com/0xCLUTCH404/CLUTCH-LogAnalyzer/releases/tag/desktop-preview-2026-12-27) |
+| [CLUTCH-AI-Pentest](https://github.com/0xCLUTCH404/CLUTCH-AI-Pentest) | [Windows preview](https://github.com/0xCLUTCH404/CLUTCH-AI-Pentest/releases/tag/desktop-preview-2026-12-27) |
+| [CLUTCH-DevSecOps](https://github.com/0xCLUTCH404/CLUTCH-DevSecOps) | [Windows preview](https://github.com/0xCLUTCH404/CLUTCH-DevSecOps/releases/tag/desktop-preview-2026-12-27) |
+| [CLUTCH-WebAudit](https://github.com/0xCLUTCH404/CLUTCH-WebAudit) | [Windows preview](https://github.com/0xCLUTCH404/CLUTCH-WebAudit/releases/tag/desktop-preview-2026-12-27) |
+| [CLUTCH-CTFLab](https://github.com/0xCLUTCH404/CLUTCH-CTFLab) | [Windows preview](https://github.com/0xCLUTCH404/CLUTCH-CTFLab/releases/tag/desktop-preview-2026-12-27) |
+| [guardihack-rssi](https://github.com/0xCLUTCH404/guardihack-rssi) | [Windows preview](https://github.com/0xCLUTCH404/guardihack-rssi/releases/tag/desktop-preview-2026-12-27) |
 | [CLUTCH-SecureVault](https://github.com/0xCLUTCH404/CLUTCH-SecureVault) | [Windows build (experimental)](https://github.com/0xCLUTCH404/CLUTCH-SecureVault/actions/runs/52162764585) |
 
 Artifacts are time-limited; if expired, check the latest successful [Actions workflows](https://github.com/0xCLUTCH404?tab=repositories). Web-based desktop editions require the Edge WebView2 Runtime and use private sessions. SecureVault remains experimental and requires independent review before handling real secrets.
