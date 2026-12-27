@@ -101,8 +101,10 @@ Selected merged contributions to security projects:
 
 ## GitHub Stats
 
+<p align="center"><sub>Portfolio statistics and language breakdown are dated snapshots · contribution streak is live.</sub></p>
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=0xCLUTCH404&show_icons=false&theme=radical&hide_border=true&bg_color=00000000&custom_title=Statistics" width="500" alt="GitHub statistics" />
+  <img src="assets/portfolio-stats.svg" width="500" alt="Dated portfolio statistics" />
 </p>
 
 <p align="center">
@@ -110,7 +112,7 @@ Selected merged contributions to security projects:
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xCLUTCH404&layout=compact&theme=radical&hide_border=true&bg_color=00000000" width="500" alt="Most used languages" />
+  <img src="assets/portfolio-languages.svg" width="500" alt="Dated portfolio programming languages" />
 </p>
 
 ---
