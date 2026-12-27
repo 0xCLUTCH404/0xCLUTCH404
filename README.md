@@ -44,6 +44,26 @@ I also maintain a separate public GitHub account with **1,700+ stars**.
 
 ---
 
+## Windows Desktop Editions
+
+The CLUTCH desktop collection uses a shared red, white and black design. Existing command-line and browser editions remain available. Download the Windows artifact from a successful GitHub Actions run (GitHub login required), extract the archive and launch the unsigned executable. Source-based launch and build instructions are also in each repository.
+
+| Project | Windows desktop |
+| :--- | :--- |
+| [CLUTCH-HashLab](https://github.com/0xCLUTCH404/CLUTCH-HashLab) | [Windows build](https://github.com/0xCLUTCH404/CLUTCH-HashLab/actions/runs/52132092179) |
+| [CLUTCH-NetMapper](https://github.com/0xCLUTCH404/CLUTCH-NetMapper) | [Windows build](https://github.com/0xCLUTCH404/CLUTCH-NetMapper/actions/runs/52132069715) |
+| [CLUTCH-LogAnalyzer](https://github.com/0xCLUTCH404/CLUTCH-LogAnalyzer) | [Windows build](https://github.com/0xCLUTCH404/CLUTCH-LogAnalyzer/actions/runs/52132113573) |
+| [CLUTCH-AI-Pentest](https://github.com/0xCLUTCH404/CLUTCH-AI-Pentest) | [Windows build](https://github.com/0xCLUTCH404/CLUTCH-AI-Pentest/actions/runs/52132087555) |
+| [CLUTCH-DevSecOps](https://github.com/0xCLUTCH404/CLUTCH-DevSecOps) | [Windows build](https://github.com/0xCLUTCH404/CLUTCH-DevSecOps/actions/runs/52132112495) |
+| [CLUTCH-WebAudit](https://github.com/0xCLUTCH404/CLUTCH-WebAudit) | [Windows build](https://github.com/0xCLUTCH404/CLUTCH-WebAudit/actions/runs/52132111577) |
+| [CLUTCH-CTFLab](https://github.com/0xCLUTCH404/CLUTCH-CTFLab) | [Windows build](https://github.com/0xCLUTCH404/CLUTCH-CTFLab/actions/runs/52132248033) |
+| [guardihack-rssi](https://github.com/0xCLUTCH404/guardihack-rssi) | [Windows build](https://github.com/0xCLUTCH404/guardihack-rssi/actions/runs/52132479451) |
+| [CLUTCH-SecureVault](https://github.com/0xCLUTCH404/CLUTCH-SecureVault) | [Preview under validation](https://github.com/0xCLUTCH404/CLUTCH-SecureVault/pull/15) |
+
+Artifacts are time-limited; if expired, check the latest successful [Actions workflows](https://github.com/0xCLUTCH404?tab=repositories). Web-based desktop editions require the Edge WebView2 Runtime and use private sessions. SecureVault remains experimental and requires independent review before handling real secrets.
+
+---
+
 ## Open Source Contributions
 
 Selected merged contributions to security projects:
