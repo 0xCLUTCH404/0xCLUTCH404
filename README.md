@@ -46,10 +46,16 @@ I also maintain a separate public GitHub account with **1,700+ stars**.
 
 ## Open Source Contributions
 
-- **OWASP Cheat Sheet Series** · [PR #3352, merged](https://github.com/OWASP/CheatSheetSeries/pull/3352) — Clarified the scope of Docker's `no-new-privileges` setting.
-- **HackTricks** · [PR #3796, merged](https://github.com/HackTricks-wiki/hacktricks/pull/3796) — Clarified which Distroless image tags include a shell.
-- **First Contributions** · [PR #130616, merged](https://github.com/firstcontributions/first-contributions/pull/130616) — Added my contributor entry.
-- **Other submissions** · [OWASP #3353](https://github.com/OWASP/CheatSheetSeries/pull/3353) · [Semgrep #4294](https://github.com/semgrep/semgrep-rules/pull/4294) · [Nuclei Templates #18677](https://github.com/projectdiscovery/nuclei-templates/pull/18677) · [Nuclei Templates #18678](https://github.com/projectdiscovery/nuclei-templates/pull/18678)
+Selected merged contributions to security projects:
+
+| Project | Merged pull requests |
+| :--- | :--- |
+| **OWASP Cheat Sheet Series** | [#3352](https://github.com/OWASP/CheatSheetSeries/pull/3352) — Docker privilege restriction clarification<br>[#3376](https://github.com/OWASP/CheatSheetSeries/pull/3376) — Corrected an invalid JSON logging example |
+| **HackTricks** | [#3796](https://github.com/HackTricks-wiki/hacktricks/pull/3796) — Distroless shell availability<br>[#3799](https://github.com/HackTricks-wiki/hacktricks/pull/3799) — Removed a duplicate image that collided on Windows |
+
+**In review:** [Semgrep Rules](https://github.com/semgrep/semgrep-rules/pulls?q=is%3Apr+author%3A0xCLUTCH404) · [Nuclei Templates](https://github.com/projectdiscovery/nuclei-templates/pull/18677).
+
+**First open-source contribution:** [First Contributions #130616](https://github.com/firstcontributions/first-contributions/pull/130616) (merged).
 
 ---
 
@@ -76,6 +82,14 @@ I also maintain a separate public GitHub account with **1,700+ stars**.
 
 
 ## Arsenal & Skills
+
+<p align="left">
+  <img src="assets/skill-badges/semgrep.svg" height="28" alt="Semgrep" />
+  <img src="assets/skill-badges/powershell.svg" height="28" alt="PowerShell" />
+  <img src="assets/skill-badges/vmware.svg" height="28" alt="VMware" />
+  <img src="assets/skill-badges/windows-server.svg" height="28" alt="Windows Server" />
+  <img src="assets/skill-badges/active-directory.svg" height="28" alt="Active Directory" />
+</p>
 
 - **Python** · HTTP response inspection in [WebAudit](https://github.com/0xCLUTCH404/CLUTCH-WebAudit) and local log analysis in [LogAnalyzer](https://github.com/0xCLUTCH404/CLUTCH-LogAnalyzer).
 - **JavaScript, HTML, and CSS** · A browser-based quiz in [CTFLab](https://github.com/0xCLUTCH404/CLUTCH-CTFLab) and an interactive incident simulation in [GuardiHack](https://github.com/0xCLUTCH404/guardihack-rssi).
