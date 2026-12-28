@@ -38,6 +38,20 @@ I also maintain a separate public GitHub account with **1,700+ stars**.
 
 ## Featured Projects
 
+### [CLUTCH Workbench](https://github.com/0xCLUTCH404/CLUTCH-Workbench)
+
+21 local-first tools for formatting, conversion, privacy, security and everyday digital tasks. No account or API key required.
+
+<p align="center">
+  <a href="https://0xclutch404.github.io/CLUTCH-Workbench/"><img src="https://raw.githubusercontent.com/0xCLUTCH404/CLUTCH-Workbench/main/assets/screenshots/overview.webp" width="760" alt="CLUTCH Workbench dashboard"></a>
+</p>
+
+**[Launch Workbench](https://0xclutch404.github.io/CLUTCH-Workbench/) · [Request a new tool](https://github.com/0xCLUTCH404/CLUTCH-Workbench/issues/new?template=feature.md) · [Source code](https://github.com/0xCLUTCH404/CLUTCH-Workbench)**
+
+Workbench evolves with community requests: suggest the utility you need and I can consider adding it.
+
+### Other featured projects
+
 - [**CLUTCH-CTFLab**](https://github.com/0xCLUTCH404/CLUTCH-CTFLab) — French-language cybersecurity quiz with 60 progressively harder challenges, explanations, and first-try scoring. [Play online](https://patch.gg/play/0xclutch404/clutch-ctflab) · [Download the offline demo](https://github.com/0xCLUTCH404/CLUTCH-CTFLab/archive/refs/heads/main.zip), extract the archive, and open `index.html`.
 - [**GuardiHack — Cyber Crisis Simulator**](https://github.com/0xCLUTCH404/guardihack-rssi) — Make decisions in three cyber crisis scenarios. [Play the demo](https://0xclutch404.github.io/guardihack-rssi/).
 - [**CLUTCH-WebAudit**](https://github.com/0xCLUTCH404/CLUTCH-WebAudit) — Inspect HTTP security headers and cookie attributes for an authorized URL. [View the demo](https://github.com/0xCLUTCH404/CLUTCH-WebAudit#d%C3%A9mo).
