@@ -50,6 +50,18 @@ I also maintain a separate public GitHub account with **1,700+ stars**.
 
 Workbench evolves with community requests: suggest the utility you need and I can consider adding it.
 
+### [CLUTCH-DevSecOps 2.0](https://github.com/0xCLUTCH404/CLUTCH-DevSecOps) — New release
+
+A local-first Windows GitHub Security Dashboard with **12 modules**: repository and CI/CD monitoring, authorized security alerts, dependency/CVE review, secret detection, Python static review, interactive charts, and PDF/HTML/JSON audit reports. The V2 dashboard replaces the original desktop preview.
+
+<p align="center">
+  <a href="https://github.com/0xCLUTCH404/CLUTCH-DevSecOps"><img src="https://raw.githubusercontent.com/0xCLUTCH404/CLUTCH-DevSecOps/main/docs/screenshots/v2-overview.webp" width="760" alt="CLUTCH-DevSecOps V2 security dashboard"></a>
+</p>
+
+**[Download V2 for Windows](https://github.com/0xCLUTCH404/CLUTCH-DevSecOps/releases/tag/v2.0.0) · [What's new and V1/V2 comparison](https://github.com/0xCLUTCH404/CLUTCH-DevSecOps#whats-new-v1-vs-v2) · [Project](https://github.com/0xCLUTCH404/CLUTCH-DevSecOps)**
+
+GitHub and OSV API integrations are optional; local review works without an API token. Bounded heuristic review, not a security certification.
+
 ### Other featured projects
 
 - [**CLUTCH-CTFLab**](https://github.com/0xCLUTCH404/CLUTCH-CTFLab) — French-language cybersecurity quiz with 60 progressively harder challenges, explanations, and first-try scoring. [Play online](https://patch.gg/play/0xclutch404/clutch-ctflab) · [Download the offline demo](https://github.com/0xCLUTCH404/CLUTCH-CTFLab/archive/refs/heads/main.zip), extract the archive, and open `index.html`.
@@ -60,7 +72,7 @@ Workbench evolves with community requests: suggest the utility you need and I ca
 
 ## Windows Desktop Editions
 
-The CLUTCH desktop collection uses a shared red, white and black design. Existing command-line and browser editions remain available. Download the unsigned `.exe` and `SHA256SUMS.txt` from the linked GitHub pre-release; verify the checksum before running. The linked Windows previews passed automated startup and graceful shutdown checks (including corrected WebView builds for CTFLab and GuardiHack RSSI). Manual visual and full functional acceptance testing remains pending. These are preview builds, not production-ready or independently security-certified releases. Source-based launch and build instructions are in each repository.
+The CLUTCH desktop collection uses a shared red, white and black design. Existing command-line and browser editions remain available. Download the unsigned `.exe` and `SHA256SUMS.txt` from the linked GitHub release or pre-release; verify the checksum before running. CLUTCH-DevSecOps 2.0 is the official successor to its desktop preview. The other linked Windows previews passed automated startup and graceful shutdown checks (including corrected WebView builds for CTFLab and GuardiHack RSSI). Manual visual and full functional acceptance testing remains pending. The other desktop builds are previews; none should be treated as independently security-certified. Source-based launch and build instructions are in each repository.
 
 | Project | Windows desktop |
 | :--- | :--- |
@@ -68,7 +80,7 @@ The CLUTCH desktop collection uses a shared red, white and black design. Existin
 | [CLUTCH-NetMapper](https://github.com/0xCLUTCH404/CLUTCH-NetMapper) | [Windows preview](https://github.com/0xCLUTCH404/CLUTCH-NetMapper/releases/tag/desktop-preview-2026-12-27) |
 | [CLUTCH-LogAnalyzer](https://github.com/0xCLUTCH404/CLUTCH-LogAnalyzer) | [Windows preview](https://github.com/0xCLUTCH404/CLUTCH-LogAnalyzer/releases/tag/desktop-preview-2026-12-27) |
 | [CLUTCH-AI-Pentest](https://github.com/0xCLUTCH404/CLUTCH-AI-Pentest) | [Windows preview](https://github.com/0xCLUTCH404/CLUTCH-AI-Pentest/releases/tag/desktop-preview-2026-12-27) |
-| [CLUTCH-DevSecOps](https://github.com/0xCLUTCH404/CLUTCH-DevSecOps) | [Windows preview](https://github.com/0xCLUTCH404/CLUTCH-DevSecOps/releases/tag/desktop-preview-2026-12-27) |
+| [CLUTCH-DevSecOps 2.0](https://github.com/0xCLUTCH404/CLUTCH-DevSecOps) | [Official V2 Windows release](https://github.com/0xCLUTCH404/CLUTCH-DevSecOps/releases/tag/v2.0.0) |
 | [CLUTCH-WebAudit](https://github.com/0xCLUTCH404/CLUTCH-WebAudit) | [Windows preview](https://github.com/0xCLUTCH404/CLUTCH-WebAudit/releases/tag/desktop-preview-2026-12-27) |
 | [CLUTCH-CTFLab](https://github.com/0xCLUTCH404/CLUTCH-CTFLab) | [Windows preview](https://github.com/0xCLUTCH404/CLUTCH-CTFLab/releases/tag/desktop-preview-2026-12-27.2) |
 | [guardihack-rssi](https://github.com/0xCLUTCH404/guardihack-rssi) | [Windows preview](https://github.com/0xCLUTCH404/guardihack-rssi/releases/tag/desktop-preview-2026-12-27.2) |
