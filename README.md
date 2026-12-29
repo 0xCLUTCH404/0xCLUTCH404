@@ -38,9 +38,9 @@ I also maintain a separate public GitHub account with **1,700+ stars**.
 
 ## Featured Projects
 
-### [CLUTCH Workbench](https://github.com/0xCLUTCH404/CLUTCH-Workbench)
+### [CLUTCH Workbench 0.2.0](https://github.com/0xCLUTCH404/CLUTCH-Workbench)
 
-21 local-first tools for formatting, conversion, privacy, security and everyday digital tasks. No account or API key required.
+21 local-first tools for formatting, conversion, privacy, security and everyday digital tasks. Version 0.2.0 adds [Workflows](https://0xclutch404.github.io/CLUTCH-Workbench/#workflows): chain up to eight steps using 17 compatible tools, use built-in presets and save workflow configurations locally without persisting input or output. No account or API key required.
 
 <p align="center">
   <a href="https://0xclutch404.github.io/CLUTCH-Workbench/"><img src="https://raw.githubusercontent.com/0xCLUTCH404/CLUTCH-Workbench/main/assets/screenshots/overview.webp" width="760" alt="CLUTCH Workbench dashboard"></a>
@@ -50,7 +50,7 @@ I also maintain a separate public GitHub account with **1,700+ stars**.
 
 Workbench evolves with community requests: suggest the utility you need and I can consider adding it.
 
-### [CLUTCH-DevSecOps 2.0.1](https://github.com/0xCLUTCH404/CLUTCH-DevSecOps) — New release
+### [CLUTCH-DevSecOps 2.0.2](https://github.com/0xCLUTCH404/CLUTCH-DevSecOps) — New release
 
 A local-first Windows GitHub Security Dashboard with **12 modules**: repository and CI/CD monitoring, authorized security alerts, dependency/CVE review, secret detection, Python static review, interactive charts, and PDF/HTML/JSON audit reports. The V2 dashboard replaces the original desktop preview.
 
@@ -72,7 +72,7 @@ GitHub and OSV API integrations are optional; local review works without an API 
 
 ## Windows Desktop Editions
 
-The CLUTCH desktop collection uses a shared red, white and black design. Existing command-line and browser editions remain available. Download the unsigned `.exe` and `SHA256SUMS.txt` from the linked GitHub release or pre-release; verify the checksum before running. CLUTCH-DevSecOps 2.0.1 is the official successor to its desktop preview. The other linked Windows previews passed automated startup and graceful shutdown checks (including corrected WebView builds for CTFLab and GuardiHack RSSI). Manual visual and full functional acceptance testing remains pending. The other desktop builds are previews; none should be treated as independently security-certified. Source-based launch and build instructions are in each repository.
+The CLUTCH desktop collection uses a shared red, white and black design. Existing command-line and browser editions remain available. Download the unsigned `.exe` and `SHA256SUMS.txt` from the linked GitHub release or pre-release; verify the checksum before running. CLUTCH-DevSecOps 2.0.2 is the official successor to its desktop preview. The other linked Windows previews passed automated startup and graceful shutdown checks (including corrected WebView builds for CTFLab and GuardiHack RSSI). Manual visual and full functional acceptance testing remains pending. The other desktop builds are previews; none should be treated as independently security-certified. Source-based launch and build instructions are in each repository.
 
 | Project | Windows desktop |
 | :--- | :--- |
@@ -80,7 +80,7 @@ The CLUTCH desktop collection uses a shared red, white and black design. Existin
 | [CLUTCH-NetMapper](https://github.com/0xCLUTCH404/CLUTCH-NetMapper) | [Windows preview](https://github.com/0xCLUTCH404/CLUTCH-NetMapper/releases/tag/desktop-preview-2026-12-27) |
 | [CLUTCH-LogAnalyzer](https://github.com/0xCLUTCH404/CLUTCH-LogAnalyzer) | [Windows preview](https://github.com/0xCLUTCH404/CLUTCH-LogAnalyzer/releases/tag/desktop-preview-2026-12-27) |
 | [CLUTCH-AI-Pentest](https://github.com/0xCLUTCH404/CLUTCH-AI-Pentest) | [Windows preview](https://github.com/0xCLUTCH404/CLUTCH-AI-Pentest/releases/tag/desktop-preview-2026-12-27) |
-| [CLUTCH-DevSecOps 2.0.1](https://github.com/0xCLUTCH404/CLUTCH-DevSecOps) | [Official V2 Windows release](https://github.com/0xCLUTCH404/CLUTCH-DevSecOps/releases/latest) |
+| [CLUTCH-DevSecOps 2.0.2](https://github.com/0xCLUTCH404/CLUTCH-DevSecOps) | [Official V2 Windows release](https://github.com/0xCLUTCH404/CLUTCH-DevSecOps/releases/latest) |
 | [CLUTCH-WebAudit](https://github.com/0xCLUTCH404/CLUTCH-WebAudit) | [Windows preview](https://github.com/0xCLUTCH404/CLUTCH-WebAudit/releases/tag/desktop-preview-2026-12-27) |
 | [CLUTCH-CTFLab](https://github.com/0xCLUTCH404/CLUTCH-CTFLab) | [Windows preview](https://github.com/0xCLUTCH404/CLUTCH-CTFLab/releases/tag/desktop-preview-2026-12-27.2) |
 | [guardihack-rssi](https://github.com/0xCLUTCH404/guardihack-rssi) | [Windows preview](https://github.com/0xCLUTCH404/guardihack-rssi/releases/tag/desktop-preview-2026-12-27.2) |
@@ -97,9 +97,9 @@ Selected merged contributions to security projects:
 | Project | Merged pull requests |
 | :--- | :--- |
 | **OWASP Cheat Sheet Series** | [#3352](https://github.com/OWASP/CheatSheetSeries/pull/3352) — Docker privilege restriction clarification<br>[#3376](https://github.com/OWASP/CheatSheetSeries/pull/3376) — Corrected an invalid JSON logging example |
-| **HackTricks** | [#3796](https://github.com/HackTricks-wiki/hacktricks/pull/3796) — Distroless shell availability<br>[#3799](https://github.com/HackTricks-wiki/hacktricks/pull/3799) — Removed a duplicate image that collided on Windows |
+| **HackTricks** | [#3796](https://github.com/HackTricks-wiki/hacktricks/pull/3796) — Distroless shell availability<br>[#3799](https://github.com/HackTricks-wiki/hacktricks/pull/3799) — Removed a duplicate image that collided on Windows<br>[#3800](https://github.com/HackTricks-wiki/hacktricks/pull/3800) — Regression tests for compact search-index rankings |
 
-**In review:** [Semgrep Rules](https://github.com/semgrep/semgrep-rules/pulls?q=is%3Apr+author%3A0xCLUTCH404) · [Nuclei Templates](https://github.com/projectdiscovery/nuclei-templates/pull/18677).
+**In review:** [HackTricks #3821](https://github.com/HackTricks-wiki/hacktricks/pull/3821) · [detect-secrets #1035](https://github.com/Yelp/detect-secrets/pull/1035) · [Semgrep Rules](https://github.com/semgrep/semgrep-rules/pulls?q=is%3Apr+author%3A0xCLUTCH404) · [Nuclei Templates](https://github.com/projectdiscovery/nuclei-templates/pull/18677).
 
 **First open-source contribution:** [First Contributions #130616](https://github.com/firstcontributions/first-contributions/pull/130616) (merged).
 
