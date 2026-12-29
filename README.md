@@ -92,16 +92,25 @@ Artifacts are time-limited; if expired, check the latest successful [Actions wor
 
 ## Open Source Contributions
 
-Selected merged contributions to security projects:
+Selected **merged** contributions to security projects:
 
-| Project | Merged pull requests |
-| :--- | :--- |
-| **OWASP Cheat Sheet Series** | [#3352](https://github.com/OWASP/CheatSheetSeries/pull/3352) — Docker privilege restriction clarification<br>[#3376](https://github.com/OWASP/CheatSheetSeries/pull/3376) — Corrected an invalid JSON logging example |
-| **HackTricks** | [#3796](https://github.com/HackTricks-wiki/hacktricks/pull/3796) — Distroless shell availability<br>[#3799](https://github.com/HackTricks-wiki/hacktricks/pull/3799) — Removed a duplicate image that collided on Windows<br>[#3800](https://github.com/HackTricks-wiki/hacktricks/pull/3800) — Regression tests for compact search-index rankings |
+| Project | What the project does | Accepted contributions |
+| :--- | :--- | :--- |
+| **OWASP Cheat Sheet Series** | Practical secure-development guidance | [#3352](https://github.com/OWASP/CheatSheetSeries/pull/3352) — Clarified the scope of Docker privilege restrictions<br>[#3376](https://github.com/OWASP/CheatSheetSeries/pull/3376) — Corrected an invalid JSON logging example |
+| **HackTricks** | Community-maintained security reference | [#3796](https://github.com/HackTricks-wiki/hacktricks/pull/3796) — Distroless shell availability<br>[#3799](https://github.com/HackTricks-wiki/hacktricks/pull/3799) — Removed a duplicate image that collided on Windows<br>[#3800](https://github.com/HackTricks-wiki/hacktricks/pull/3800) — Regression tests for compact search-index rankings |
+| **First Contributions** | A beginner-friendly introduction to the GitHub contribution process | [#130616](https://github.com/firstcontributions/first-contributions/pull/130616) — First practice pull request, merged; not a security fix |
 
-**In review:** [HackTricks #3821](https://github.com/HackTricks-wiki/hacktricks/pull/3821) · [detect-secrets #1035](https://github.com/Yelp/detect-secrets/pull/1035) · [Semgrep Rules](https://github.com/semgrep/semgrep-rules/pulls?q=is%3Apr+author%3A0xCLUTCH404) · [Nuclei Templates](https://github.com/projectdiscovery/nuclei-templates/pull/18677).
+Selected proposals and work awaiting maintainer decisions (not yet merged):
 
-**First open-source contribution:** [First Contributions #130616](https://github.com/firstcontributions/first-contributions/pull/130616) (merged).
+- **Actix Web** — Rust framework for HTTP applications and APIs. [Design discussion #4712](https://github.com/actix/actix-web/issues/4712#issuecomment-8198277093): proposed opt-in recovery after oversized input lines, bounded discard and encoding-aware regression tests. Discussion only; no implementation PR.
+- **OWASP Cheat Sheet Series** — [#3432](https://github.com/OWASP/CheatSheetSeries/pull/3432) (draft): clarify the distinction between CORS response sharing and other security controls.
+- **HackTricks** — [#3821](https://github.com/HackTricks-wiki/hacktricks/pull/3821), [#3822](https://github.com/HackTricks-wiki/hacktricks/pull/3822), [#3826](https://github.com/HackTricks-wiki/hacktricks/pull/3826), [#3828](https://github.com/HackTricks-wiki/hacktricks/pull/3828): improve build-tool validation, temporary-directory cleanup and file metadata preservation.
+- **detect-secrets** — [#1035](https://github.com/Yelp/detect-secrets/pull/1035): clarify manual audit labels and verification metadata.
+- **Semgrep Rules** — [Rule proposals](https://github.com/semgrep/semgrep-rules/pulls?q=is%3Apr+author%3A0xCLUTCH404) for static-analysis accuracy and applicability.
+- **Nuclei Templates** — [#18677](https://github.com/projectdiscovery/nuclei-templates/pull/18677): improve Akamai cache-header matching.
+- **First Contributions** — [#130685](https://github.com/firstcontributions/first-contributions/pull/130685): make French tutorial branch commands copyable.
+
+[Latest external pull request status](https://github.com/search?q=is%3Apr+author%3A0xCLUTCH404+-user%3A0xCLUTCH404&type=pullrequests). Contributions include AI-assisted development and review; the linked changes and maintainer decisions describe the actual scope. These contributions do not imply affiliation with the projects or discovery of a confirmed vulnerability.
 
 ---
 
