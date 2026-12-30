@@ -296,7 +296,7 @@ Selected proposals and work awaiting maintainer decisions (not counted as merged
 
 <div align="center">
 
-<img src="assets/stats/2026-12-30/contribution-snake-red.svg" width="100%" alt="Animated red snake over the GitHub contribution calendar as of 30 Dec 2026" />
+<img src="assets/stats/2026-12-30/contribution-snake-red-smooth.svg" width="100%" alt="Animated red snake over the GitHub contribution calendar as of 30 Dec 2026" />
 
 </div>
 
