@@ -274,18 +274,18 @@ Selected proposals and work awaiting maintainer decisions (not counted as merged
 
 ## GitHub Activity & statistics
 
-<p align="center"><sub>Portfolio statistics and language breakdown are dated snapshots; for current counts, use the native GitHub profile. The contribution streak is provided by an external service.</sub></p>
+<p align="center"><sub>Snapshots verified 30 Dec 2026: 10 public original technical projects; merged PRs exclude bot authors; upstream count excludes the First Contributions tutorial PR. The streak and calendar use the native GitHub profile, not a lifetime total.</sub></p>
 
 <p align="center">
-  <img src="assets/portfolio-stats.svg" width="500" alt="Dated portfolio statistics" />
+  <img src="assets/portfolio-stats.svg?v=20261230" width="500" alt="Dated portfolio statistics" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=0xCLUTCH404&theme=radical&hide_border=true" width="500" alt="GitHub contribution streak" />
+  <img src="assets/github-streak.svg?v=20261230" width="500" alt="681 contributions in the last year; current and longest streak: 7 days" />
 </p>
 
 <p align="center">
-  <img src="assets/portfolio-languages.svg" width="500" alt="Dated portfolio programming languages" />
+  <img src="assets/portfolio-languages.svg?v=20261230" width="500" alt="Dated portfolio programming languages" />
 </p>
 
 ---
@@ -296,7 +296,7 @@ Selected proposals and work awaiting maintainer decisions (not counted as merged
 
 <div align="center">
 
-<img src="assets/contribution-snake-red.svg" width="100%" alt="Animated red contribution snake" />
+<img src="assets/contribution-snake-red.svg?v=20261230" width="100%" alt="Animated red snake over the GitHub contribution calendar as of 30 Dec 2026" />
 
 </div>
 
