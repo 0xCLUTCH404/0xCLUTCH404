@@ -52,9 +52,9 @@ Green badges link to selected accepted changes, amber to a proposal, and red to 
 
 ## Featured Projects
 
-### [CLUTCH Workbench 0.3.0](https://github.com/0xCLUTCH404/CLUTCH-Workbench)
+### [CLUTCH Workbench](https://github.com/0xCLUTCH404/CLUTCH-Workbench)
 
-21 local-first tools for formatting, conversion, privacy, security and everyday digital tasks. [Version 0.3.0](https://github.com/0xCLUTCH404/CLUTCH-Workbench/releases/tag/v0.3.0) brings portable JSON workflow recipes: chain up to eight steps using 17 compatible tools, save configurations locally, and exchange recipes without sharing input or output. Imports are validated locally and never run automatically. No account or API key required.
+21 local-first tools for formatting, conversion, privacy, security and everyday digital tasks. The live GitHub Pages app displays v0.3.1 (JSON formatting and the JSON/SHA-256 workflow verified 30 December 2026); the latest tagged release is [v0.3.0](https://github.com/0xCLUTCH404/CLUTCH-Workbench/releases/tag/v0.3.0) brings portable JSON workflow recipes: chain up to eight steps using 17 compatible tools, save configurations locally, and exchange recipes without sharing input or output. Imports are validated locally and never run automatically. No account or API key required.
 
 <p align="center">
   <a href="https://0xclutch404.github.io/CLUTCH-Workbench/"><img src="https://raw.githubusercontent.com/0xCLUTCH404/CLUTCH-Workbench/main/assets/screenshots/overview.webp" width="760" alt="CLUTCH Workbench dashboard"></a>
