@@ -54,6 +54,8 @@ Green badges link to selected accepted changes, amber to a proposal, and red to 
 
 ## Featured Projects
 
+[**Centralized portfolio — project showcase and source**](https://github.com/0xCLUTCH404/0xCLUTCH404/blob/main/docs/index.html) (GitHub Pages deployment pending).
+
 ### [CLUTCH Workbench](https://github.com/0xCLUTCH404/CLUTCH-Workbench)
 
 21 local-first tools for formatting, conversion, privacy, security and everyday digital tasks. **Current version: 0.3.1 Studio.** Compare two or three imported security reports locally, verify their integrity, or chain up to eight text transformations using reusable JSON workflow recipes. No account or API key required.
