@@ -54,7 +54,7 @@ Green badges link to selected accepted changes, amber to a proposal, and red to 
 
 ## Featured Projects
 
-[**Centralized portfolio — project showcase and source**](https://github.com/0xCLUTCH404/0xCLUTCH404/blob/main/docs/index.html) (GitHub Pages deployment pending).
+[**Centralized portfolio — live project showcase**](https://0xclutch404.github.io/0xCLUTCH404/) · [Portfolio source](https://github.com/0xCLUTCH404/0xCLUTCH404/blob/main/docs/index.html).
 
 ### [CLUTCH Workbench](https://github.com/0xCLUTCH404/CLUTCH-Workbench)
 
@@ -78,6 +78,7 @@ GitHub and OSV API integrations are optional; local review works without an API 
 
 ### Other featured projects
 
+- [**CLUTCH-StarAudit**](https://github.com/0xCLUTCH404/CLUTCH-StarAudit) — Read-only aggregate analysis of GitHub repository engagement, with synthetic demo data and exports. Source and automated tests are available; authenticated sampling remains to be validated before the Windows release is published.
 - [**CLUTCH-CTFLab**](https://github.com/0xCLUTCH404/CLUTCH-CTFLab) — French-language cybersecurity quiz with 60 progressively harder challenges, explanations, and first-try scoring. [Play online](https://patch.gg/play/0xclutch404/clutch-ctflab) · [Download the offline demo](https://github.com/0xCLUTCH404/CLUTCH-CTFLab/archive/refs/heads/main.zip), extract the archive, and open `index.html`.
 - [**GuardiHack — Cyber Crisis Simulator**](https://github.com/0xCLUTCH404/guardihack-rssi) — Make decisions in three cyber crisis scenarios. [Play the demo](https://0xclutch404.github.io/guardihack-rssi/).
 - [**CLUTCH-WebAudit**](https://github.com/0xCLUTCH404/CLUTCH-WebAudit) — Inspect HAR traffic, compare evidence snapshots and review authorized TLS and HTTP observations. [View the demo](https://github.com/0xCLUTCH404/CLUTCH-WebAudit#d%C3%A9mo).
@@ -120,7 +121,7 @@ Selected proposals and work awaiting maintainer decisions (not counted as merged
 - **Actix Web** — Rust framework for HTTP applications and APIs. [Design discussion #4712](https://github.com/actix/actix-web/issues/4712#issuecomment-8198277093): proposed opt-in recovery after oversized input lines, bounded discard and encoding-aware regression tests. Discussion only; no implementation PR.
 - **OWASP Cheat Sheet Series** — [#3432](https://github.com/OWASP/CheatSheetSeries/pull/3432) (draft): clarify the distinction between CORS response sharing and other security controls.
 - **HackTricks** — [#3821](https://github.com/HackTricks-wiki/hacktricks/pull/3821), [#3822](https://github.com/HackTricks-wiki/hacktricks/pull/3822), [#3826](https://github.com/HackTricks-wiki/hacktricks/pull/3826), [#3828](https://github.com/HackTricks-wiki/hacktricks/pull/3828): improve build-tool validation, temporary-directory cleanup and file metadata preservation.
-- **detect-secrets** — [#1035](https://github.com/Yelp/detect-secrets/pull/1035): clarify manual audit labels and verification metadata.
+- **detect-secrets** — [#1035](https://github.com/Yelp/detect-secrets/pull/1035): clarify manual audit labels and verification metadata; [#1040](https://github.com/Yelp/detect-secrets/pull/1040) (opened 31 December): handle invalid YAML timestamps without aborting scans.
 - **Semgrep Rules** — [Rule proposals](https://github.com/semgrep/semgrep-rules/pulls?q=is%3Apr+author%3A0xCLUTCH404) for static-analysis accuracy and applicability.
 - **Nuclei Templates** — [#18677](https://github.com/projectdiscovery/nuclei-templates/pull/18677): improve Akamai cache-header matching.
 - **First Contributions** — [#130685](https://github.com/firstcontributions/first-contributions/pull/130685): make French tutorial branch commands copyable.
