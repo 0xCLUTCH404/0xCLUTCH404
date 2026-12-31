@@ -56,25 +56,21 @@ Green badges link to selected accepted changes, amber to a proposal, and red to 
 
 ### [CLUTCH Workbench](https://github.com/0xCLUTCH404/CLUTCH-Workbench)
 
-21 local-first tools for formatting, conversion, privacy, security and everyday digital tasks. The live GitHub Pages app displays v0.3.1 (JSON formatting and the JSON/SHA-256 workflow verified 30 December 2026); the latest tagged release is [v0.3.0](https://github.com/0xCLUTCH404/CLUTCH-Workbench/releases/tag/v0.3.0) brings portable JSON workflow recipes: chain up to eight steps using 17 compatible tools, save configurations locally, and exchange recipes without sharing input or output. Imports are validated locally and never run automatically. No account or API key required.
+21 local-first tools for formatting, conversion, privacy, security and everyday digital tasks. **Current version: 0.3.1 Studio.** Compare two or three imported security reports locally, verify their integrity, or chain up to eight text transformations using reusable JSON workflow recipes. No account or API key required.
 
-<p align="center">
-  <a href="https://0xclutch404.github.io/CLUTCH-Workbench/"><img src="https://raw.githubusercontent.com/0xCLUTCH404/CLUTCH-Workbench/main/assets/screenshots/overview.webp" width="760" alt="CLUTCH Workbench dashboard"></a>
-</p>
-
-**[Launch Workbench](https://0xclutch404.github.io/CLUTCH-Workbench/) · [Request a new tool](https://github.com/0xCLUTCH404/CLUTCH-Workbench/issues/new?template=feature.md) · [Source code](https://github.com/0xCLUTCH404/CLUTCH-Workbench)**
+**[Download Windows](https://github.com/0xCLUTCH404/CLUTCH-Workbench/releases/tag/desktop-preview-2026-12-30) · [Launch Workbench](https://0xclutch404.github.io/CLUTCH-Workbench/) · [Request a new tool](https://github.com/0xCLUTCH404/CLUTCH-Workbench/issues/new?template=feature.md) · [Source code](https://github.com/0xCLUTCH404/CLUTCH-Workbench)**
 
 Workbench evolves with community requests: suggest the utility you need and I can consider adding it.
 
-### [CLUTCH-DevSecOps 2.0.2](https://github.com/0xCLUTCH404/CLUTCH-DevSecOps) — New release
+### [CLUTCH-DevSecOps 2.0.3](https://github.com/0xCLUTCH404/CLUTCH-DevSecOps) — New release
 
-A local-first Windows GitHub Security Dashboard with **12 modules**: repository and CI/CD monitoring, authorized security alerts, dependency/CVE review, secret detection, Python static review, interactive charts, and PDF/HTML/JSON audit reports. The V2 dashboard replaces the original desktop preview.
+A local-first Windows GitHub Security Dashboard with **12 modules**: repository and CI/CD monitoring, authorized security alerts, dependency/CVE review, secret detection, Python static review, interactive charts, and PDF/HTML/JSON audit reports. The current patch optimizes incremental credential evidence line coordinates while preserving coordinate-only reports.
 
 <p align="center">
   <a href="https://github.com/0xCLUTCH404/CLUTCH-DevSecOps"><img src="https://raw.githubusercontent.com/0xCLUTCH404/CLUTCH-DevSecOps/main/docs/screenshots/v2-overview.webp" width="760" alt="CLUTCH-DevSecOps V2 security dashboard"></a>
 </p>
 
-**[Download V2 for Windows](https://github.com/0xCLUTCH404/CLUTCH-DevSecOps/releases/latest) · [What's new and V1/V2 comparison](https://github.com/0xCLUTCH404/CLUTCH-DevSecOps#whats-new-v1-vs-v2) · [Project](https://github.com/0xCLUTCH404/CLUTCH-DevSecOps)**
+**[Download Windows 2.0.3](https://github.com/0xCLUTCH404/CLUTCH-DevSecOps/releases/tag/v2.0.3) · [Current features](https://github.com/0xCLUTCH404/CLUTCH-DevSecOps#readme) · [Project](https://github.com/0xCLUTCH404/CLUTCH-DevSecOps)**
 
 GitHub and OSV API integrations are optional; local review works without an API token. Bounded heuristic review, not a security certification.
 
@@ -82,27 +78,28 @@ GitHub and OSV API integrations are optional; local review works without an API 
 
 - [**CLUTCH-CTFLab**](https://github.com/0xCLUTCH404/CLUTCH-CTFLab) — French-language cybersecurity quiz with 60 progressively harder challenges, explanations, and first-try scoring. [Play online](https://patch.gg/play/0xclutch404/clutch-ctflab) · [Download the offline demo](https://github.com/0xCLUTCH404/CLUTCH-CTFLab/archive/refs/heads/main.zip), extract the archive, and open `index.html`.
 - [**GuardiHack — Cyber Crisis Simulator**](https://github.com/0xCLUTCH404/guardihack-rssi) — Make decisions in three cyber crisis scenarios. [Play the demo](https://0xclutch404.github.io/guardihack-rssi/).
-- [**CLUTCH-WebAudit**](https://github.com/0xCLUTCH404/CLUTCH-WebAudit) — Inspect HTTP security headers and cookie attributes for an authorized URL. [View the demo](https://github.com/0xCLUTCH404/CLUTCH-WebAudit#d%C3%A9mo).
+- [**CLUTCH-WebAudit**](https://github.com/0xCLUTCH404/CLUTCH-WebAudit) — Inspect HAR traffic, compare evidence snapshots and review authorized TLS and HTTP observations. [View the demo](https://github.com/0xCLUTCH404/CLUTCH-WebAudit#d%C3%A9mo).
 
 ---
 
-## Windows Desktop Editions
+## Current Windows downloads
 
-The CLUTCH desktop collection uses a shared red, white and black design. Existing command-line and browser editions remain available. Download the unsigned `.exe` and `SHA256SUMS.txt` from the linked GitHub release or pre-release; verify the checksum before running. CLUTCH-DevSecOps 2.0.2 is the official successor to its desktop preview. The other linked Windows previews passed automated startup and graceful shutdown checks (including corrected WebView builds for CTFLab and GuardiHack RSSI). Manual visual and full functional acceptance testing remains pending. The other desktop builds are previews; none should be treated as independently security-certified. Source-based launch and build instructions are in each repository.
+All packages below are the current published Windows x64 builds, for laptops and desktop PCs. Download the single `.exe` and `SHA256SUMS.txt`; verify the checksum before running. The source code and optional developer scripts remain in each repository. The executables are unsigned; independent security review and manual acceptance tests remain necessary.
 
-| Project | Windows desktop |
+| Project | Current release |
 | :--- | :--- |
-| [CLUTCH-HashLab](https://github.com/0xCLUTCH404/CLUTCH-HashLab) | [Windows preview](https://github.com/0xCLUTCH404/CLUTCH-HashLab/releases/tag/desktop-preview-2026-12-27) |
-| [CLUTCH-NetMapper](https://github.com/0xCLUTCH404/CLUTCH-NetMapper) | [Windows preview](https://github.com/0xCLUTCH404/CLUTCH-NetMapper/releases/tag/desktop-preview-2026-12-27) |
-| [CLUTCH-LogAnalyzer](https://github.com/0xCLUTCH404/CLUTCH-LogAnalyzer) | [Windows preview](https://github.com/0xCLUTCH404/CLUTCH-LogAnalyzer/releases/tag/desktop-preview-2026-12-27) |
-| [CLUTCH-AI-Pentest](https://github.com/0xCLUTCH404/CLUTCH-AI-Pentest) | [Windows preview](https://github.com/0xCLUTCH404/CLUTCH-AI-Pentest/releases/tag/desktop-preview-2026-12-27) |
-| [CLUTCH-DevSecOps 2.0.2](https://github.com/0xCLUTCH404/CLUTCH-DevSecOps) | [Official V2 Windows release](https://github.com/0xCLUTCH404/CLUTCH-DevSecOps/releases/latest) |
-| [CLUTCH-WebAudit](https://github.com/0xCLUTCH404/CLUTCH-WebAudit) | [Windows preview](https://github.com/0xCLUTCH404/CLUTCH-WebAudit/releases/tag/desktop-preview-2026-12-27) |
-| [CLUTCH-CTFLab](https://github.com/0xCLUTCH404/CLUTCH-CTFLab) | [Windows preview](https://github.com/0xCLUTCH404/CLUTCH-CTFLab/releases/tag/desktop-preview-2026-12-27.2) |
-| [guardihack-rssi](https://github.com/0xCLUTCH404/guardihack-rssi) | [Windows preview](https://github.com/0xCLUTCH404/guardihack-rssi/releases/tag/desktop-preview-2026-12-27.2) |
-| [CLUTCH-SecureVault](https://github.com/0xCLUTCH404/CLUTCH-SecureVault) | [Windows preview (experimental)](https://github.com/0xCLUTCH404/CLUTCH-SecureVault/releases/tag/desktop-preview-2026-12-27) |
+| [guardihack-rssi](https://github.com/0xCLUTCH404/guardihack-rssi) | [27 Dec 2026 · shutdown fix](https://github.com/0xCLUTCH404/guardihack-rssi/releases/tag/desktop-preview-2026-12-27.2) |
+| [CLUTCH-AI-Pentest](https://github.com/0xCLUTCH404/CLUTCH-AI-Pentest) | [2.1 preview](https://github.com/0xCLUTCH404/CLUTCH-AI-Pentest/releases/tag/desktop-preview-2026-12-31-v2.1) |
+| [CLUTCH-CTFLab](https://github.com/0xCLUTCH404/CLUTCH-CTFLab) | [30 Dec 2026 · Studio preview](https://github.com/0xCLUTCH404/CLUTCH-CTFLab/releases/tag/desktop-preview-2026-12-30) |
+| [CLUTCH-DevSecOps](https://github.com/0xCLUTCH404/CLUTCH-DevSecOps) | [2.0.3](https://github.com/0xCLUTCH404/CLUTCH-DevSecOps/releases/tag/v2.0.3) |
+| [CLUTCH-HashLab](https://github.com/0xCLUTCH404/CLUTCH-HashLab) | [30 Dec 2026 · Studio preview](https://github.com/0xCLUTCH404/CLUTCH-HashLab/releases/tag/desktop-preview-2026-12-30) |
+| [CLUTCH-LogAnalyzer](https://github.com/0xCLUTCH404/CLUTCH-LogAnalyzer) | [30 Dec 2026 · Studio preview](https://github.com/0xCLUTCH404/CLUTCH-LogAnalyzer/releases/tag/desktop-preview-2026-12-30) |
+| [CLUTCH-NetMapper](https://github.com/0xCLUTCH404/CLUTCH-NetMapper) | [30 Dec 2026 · Studio preview](https://github.com/0xCLUTCH404/CLUTCH-NetMapper/releases/tag/desktop-preview-2026-12-30) |
+| [CLUTCH-SecureVault](https://github.com/0xCLUTCH404/CLUTCH-SecureVault) | [30 Dec 2026 · Studio preview](https://github.com/0xCLUTCH404/CLUTCH-SecureVault/releases/tag/desktop-preview-2026-12-30) |
+| [CLUTCH-WebAudit](https://github.com/0xCLUTCH404/CLUTCH-WebAudit) | [30 Dec 2026 · Studio preview](https://github.com/0xCLUTCH404/CLUTCH-WebAudit/releases/tag/desktop-preview-2026-12-30) |
+| [CLUTCH-Workbench](https://github.com/0xCLUTCH404/CLUTCH-Workbench) | [0.3.1 Studio preview](https://github.com/0xCLUTCH404/CLUTCH-Workbench/releases/tag/desktop-preview-2026-12-30) |
 
-Artifacts are time-limited; if expired, check the latest successful [Actions workflows](https://github.com/0xCLUTCH404?tab=repositories). Web-based desktop editions require the Edge WebView2 Runtime and use private sessions. SecureVault remains experimental and requires independent review before handling real secrets.
+The web/PWA editions remain available where documented. GuardiHack RSSI and CTFLab require Edge WebView2 Runtime on Windows. SecureVault is experimental: use disposable data only.
 
 ---
 
